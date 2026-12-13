@@ -1,0 +1,1597 @@
+{
+ "run_id": "20261210-111517",
+ "data_report": "[no AI data report] {\"n_etfs\": 50, \"date_range\": [\"2021-01-04\", \"2026-12-09\"], \"issues_by_type\": {\"late_start\": 15, \"extreme_move\": 14}, \"leverage_factors\": {\"COPPER LVG\": 3, \"EURO STOXX 2X\": 2, \"NASDAQ 3X\": 3, \"PALLADIUM LVG\": 2, \"S&P 500 SHORT\": -1, \"STOXX SHORT\": -2}, \"currencies\": {\"EUR\": 50}}",
+ "data_summary": {
+  "n_etfs": 50,
+  "date_range": [
+   "2021-01-04",
+   "2026-12-09"
+  ],
+  "issues_by_type": {
+   "late_start": 15,
+   "extreme_move": 14
+  },
+  "leverage_factors": {
+   "COPPER LVG": 3,
+   "EURO STOXX 2X": 2,
+   "NASDAQ 3X": 3,
+   "PALLADIUM LVG": 2,
+   "S&P 500 SHORT": -1,
+   "STOXX SHORT": -2
+  },
+  "currencies": {
+   "EUR": 50
+  }
+ },
+ "macro": {
+  "facts": [
+   {
+    "text": "The US Federal Reserve raised interest rates in its final meeting of the year despite pressure from Trump to cut, with officials signalling further rises likely in 2027.",
+    "sources": [
+     "IR1",
+     "IR4",
+     "IR7"
+    ]
+   },
+   {
+    "text": "Trump aide Natalie Harp and Trump himself emailed and wrote directly to Fed board members to demand interest rate cuts.",
+    "sources": [
+     "IR2",
+     "IR3"
+    ]
+   },
+   {
+    "text": "ECB's Lagarde called the digital euro 'much better' than stablecoins and is heading to Davos after being offered the top job at the World Economic Forum.",
+    "sources": [
+     "EU1",
+     "EU4",
+     "EU5"
+    ]
+   },
+   {
+    "text": "ECB officials De Cos and Vujcic commented on acting decisively on inflation and how AI adoption could boost euro zone productivity sharply.",
+    "sources": [
+     "EU3",
+     "EU6"
+    ]
+   },
+   {
+    "text": "Oil prices swung and dropped amid surging US crude stockpiles, tanker attacks, supply surpluses, and Saudi Arabia cutting all oil prices to Asia for January 2027.",
+    "sources": [
+     "GEO1",
+     "GEO3",
+     "GEO6",
+     "GEO7",
+     "COM6"
+    ]
+   },
+   {
+    "text": "Gold prices hit a wave of selling and saw a rally depending on the softer Fed rate outlook and post-weak jobs report.",
+    "sources": [
+     "COM1",
+     "COM5",
+     "COM8"
+    ]
+   }
+  ],
+  "overall": "The macroeconomic landscape is dominated by the US Federal Reserve raising interest rates and signaling further hikes in 2027 despite direct political pressure from Trump. Meanwhile, the European Central Bank focuses on euro-zone productivity via AI, digital euro developments, and readiness to tackle inflation. Commodity markets face downward pressure from rising US stockpiles and Saudi price cuts to Asia, creating a complex backdrop for global portfolios.",
+  "model": "gemini-3.5-flash-lite",
+  "theme_views": {
+   "Defensive sector": {
+    "view": "neutral",
+    "reason": "No direct catalysts mentioned affecting defensive sectors.",
+    "sources": []
+   },
+   "Digital assets": {
+    "view": "neutral",
+    "reason": "ECB commentary focused on the digital euro versus stablecoins.",
+    "sources": [
+     "EU1"
+    ]
+   },
+   "EUR bonds": {
+    "view": "neutral",
+    "reason": "ECB officials discussed readiness to act on inflation and future rate paths without immediate rate action.",
+    "sources": [
+     "EU2",
+     "EU3"
+    ]
+   },
+   "Emerging markets": {
+    "view": "neutral",
+    "reason": "Oil price cuts to Asia and critical mineral risk landscapes present mixed conditions.",
+    "sources": [
+     "GEO2",
+     "COM6"
+    ]
+   },
+   "Energy & commodities": {
+    "view": "negative",
+    "reason": "Oil prices dropped due to rising US crude stockpiles and Saudi Arabia cutting oil prices to Asia.",
+    "sources": [
+     "GEO1",
+     "COM6"
+    ]
+   },
+   "Energy transition": {
+    "view": "neutral",
+    "reason": "General market trends noted for low-carbon energy without specific policy shocks.",
+    "sources": [
+     "GEO4"
+    ]
+   },
+   "Equity / Tech": {
+    "view": "neutral",
+    "reason": "ECB officials noted AI could boost euro zone productivity, but US rate hikes introduce tighter conditions.",
+    "sources": [
+     "EU6",
+     "IR1"
+    ]
+   },
+   "European equity": {
+    "view": "neutral",
+    "reason": "ECB officials highlighted readiness to act on inflation and potential AI productivity boosts against ongoing leadership transitions.",
+    "sources": [
+     "EU3",
+     "EU6",
+     "EU8"
+    ]
+   },
+   "Financials": {
+    "view": "neutral",
+    "reason": "ECB commentary focused on inflation action and digital euro discussions.",
+    "sources": [
+     "EU1",
+     "EU3"
+    ]
+   },
+   "Frontier tech": {
+    "view": "neutral",
+    "reason": "No specific news impacting quantum or space themes directly.",
+    "sources": []
+   },
+   "Global equity (benchmark)": {
+    "view": "neutral",
+    "reason": "Mixed signals from tightening US monetary policy, fluctuating oil prices, and euro-zone productivity discussions.",
+    "sources": [
+     "IR1",
+     "GEO1",
+     "EU6"
+    ]
+   },
+   "Health care": {
+    "view": "neutral",
+    "reason": "No direct sector-specific news reported.",
+    "sources": []
+   },
+   "Home market": {
+    "view": "neutral",
+    "reason": "Broader euro-zone topics apply without specific regional equity impacts cited.",
+    "sources": []
+   },
+   "Income strategies": {
+    "view": "neutral",
+    "reason": "Mixed interest rate environments provide offsetting income dynamics.",
+    "sources": [
+     "IR1",
+     "EU2"
+    ]
+   },
+   "Industrial & strategic metals": {
+    "view": "neutral",
+    "reason": "Global critical mineral risks noted but lack direct pricing direction.",
+    "sources": [
+     "GEO2"
+    ]
+   },
+   "Leveraged & inverse": {
+    "view": "neutral",
+    "reason": "Driven by underlying asset volatility across shifting Fed and oil updates.",
+    "sources": [
+     "IR1",
+     "GEO1"
+    ]
+   },
+   "Money market (cash)": {
+    "view": "neutral",
+    "reason": "ECB short-term rates follow euro-area policy while the Fed tightens US monetary policy.",
+    "sources": [
+     "IR1",
+     "EU2"
+    ]
+   },
+   "Precious metals": {
+    "view": "negative",
+    "reason": "Gold prices faced heavy selling following the Fed's rate hike and signals of more hikes in 2027.",
+    "sources": [
+     "COM1"
+    ]
+   },
+   "Size & style factors": {
+    "view": "neutral",
+    "reason": "No direct style or factor catalysts reported in the headlines.",
+    "sources": []
+   },
+   "US bonds": {
+    "view": "negative",
+    "reason": "The Federal Reserve raised interest rates and signalled further rate hikes in 2027.",
+    "sources": [
+     "IR1",
+     "IR7"
+    ]
+   },
+   "US equity": {
+    "view": "neutral",
+    "reason": "US equities face pressures from the Federal Reserve's rate hikes despite political demands for rate cuts.",
+    "sources": [
+     "IR1",
+     "IR4"
+    ]
+   },
+   "Fixed income / Bonds": {
+    "view": "neutral",
+    "reason": "same as EUR bonds: ECB officials discussed readiness to act on inflation and future rate paths without immediate rate action.",
+    "sources": [
+     "EU2",
+     "EU3"
+    ]
+   }
+  },
+  "headlines": {
+   "IR1": "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera (2026-12-10)",
+   "IR2": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC (2026-12-09)",
+   "IR3": "Trump Wrote Directly to Fed Officials to Push for Lower Rates - The New York Times (2026-12-09)",
+   "IR4": "The Federal Reserve raises key interest rate despite pressure from Trump to cut - NPR (2026-12-09)",
+   "IR5": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News (2026-12-09)",
+   "IR6": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts - CBS News (2026-12-09)",
+   "IR7": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC (2026-12-09)",
+   "IR8": "Trump lashes out at Federal Reserve over interest rate hike expected this week - The Washington Post (2026-12-07)",
+   "EU1": "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance - TradingView (2026-12-09)",
+   "EU2": "Will the ECB Raise Interest Rates Again in 2027? - Morningstar (2026-12-08)",
+   "EU3": "De Cos Says He\u2019s Ready to Act Decisively on Inflation at ECB - Bloomberg.com (2026-12-07)",
+   "EU4": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year - Yahoo! Finance Canada (2026-12-04)",
+   "EU5": "ECB\u2019s Lagarde is heading to Davos - POLITICO.eu (2026-12-04)",
+   "EU6": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says - Reuters (2026-12-04)",
+   "EU7": "AI adoption could boost euro zone productivity sharply, ECB's Vujcic says - Charlotte Observer (2026-12-04)",
+   "EU8": "New ECB leadership, old problems - Axios (2026-12-03)",
+   "GEO1": "Oil Drops $1 as US Crude Stockpiles Surge; Geopolitical Risks Linger - Global Banking & Finance Review (2026-12-09)",
+   "GEO2": "Global race for critical minerals shaping political risk landscape in emerging markets, says Willis - Yahoo Finance (2026-12-09)",
+   "GEO3": "Oil Swings After Three-Day Slump as Attacks on Tankers Mount - Bloomberg.com (2026-12-08)",
+   "GEO4": "Low-carbon energy: market trends and risk insights - Allianz Commercial (2026-12-08)",
+   "GEO5": "Weekly market commentary - BlackRock (2026-12-07)",
+   "GEO6": "Crude Prices Slip on Risk-Off Sentiment in Asset Markets - Nasdaq (2026-12-07)",
+   "GEO7": "WTI holds steady above $83.50 as supply surplus offsets geopolitical risks - www.tmgm.com (2026-12-04)",
+   "GEO8": "Everyone's Short Oil, Long AI and Betting Against the Fed. What Could Go Wrong? - The Dark Side Of The Boom (2026-12-04)",
+   "COM1": "Gold prices hit with wave of selling as Fed raises rates signals two more hikes in 2027 - Kitco (2026-12-09)",
+   "COM2": "A Crucial Question Hangs Over the Fed Meeting: What if Oil Prices Plunge Next Year? - Barron's (2026-12-09)",
+   "COM3": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook - WSJ (2026-12-08)",
+   "COM4": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider (2026-12-07)",
+   "COM5": "Gold prices today, Monday, December 7, 2026: Gold prices rose following a weak November jobs report - Yahoo Finance (2026-12-07)",
+   "COM6": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 - Bloomberg (2026-12-05)",
+   "COM7": "Oil Price Forecast 2027: How Far Could Brent Crude Fall? - Morningstar (2026-12-03)",
+   "COM8": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters (2026-12-03)"
+  },
+  "summary": "FACTS (from the headlines)\n- The US Federal Reserve raised interest rates in its final meeting of the year despite pressure from Trump to cut, with officials signalling further rises likely in 2027. [IR1, IR4, IR7]\n- Trump aide Natalie Harp and Trump himself emailed and wrote directly to Fed board members to demand interest rate cuts. [IR2, IR3]\n- ECB's Lagarde called the digital euro 'much better' than stablecoins and is heading to Davos after being offered the top job at the World Economic Forum. [EU1, EU4, EU5]\n- ECB officials De Cos and Vujcic commented on acting decisively on inflation and how AI adoption could boost euro zone productivity sharply. [EU3, EU6]\n- Oil prices swung and dropped amid surging US crude stockpiles, tanker attacks, supply surpluses, and Saudi Arabia cutting all oil prices to Asia for January 2027. [GEO1, GEO3, GEO6, GEO7, COM6]\n- Gold prices hit a wave of selling and saw a rally depending on the softer Fed rate outlook and post-weak jobs report. [COM1, COM5, COM8]\n\nNET VIEW PER THEME (inference)\n- Digital assets: NEUTRAL - ECB commentary focused on the digital euro versus stablecoins. [EU1]\n- EUR bonds: NEUTRAL - ECB officials discussed readiness to act on inflation and future rate paths without immediate rate action. [EU2, EU3]\n- Emerging markets: NEUTRAL - Oil price cuts to Asia and critical mineral risk landscapes present mixed conditions. [GEO2, COM6]\n- Energy & commodities: NEGATIVE - Oil prices dropped due to rising US crude stockpiles and Saudi Arabia cutting oil prices to Asia. [GEO1, COM6]\n- Energy transition: NEUTRAL - General market trends noted for low-carbon energy without specific policy shocks. [GEO4]\n- Equity / Tech: NEUTRAL - ECB officials noted AI could boost euro zone productivity, but US rate hikes introduce tighter conditions. [EU6, IR1]\n- European equity: NEUTRAL - ECB officials highlighted readiness to act on inflation and potential AI productivity boosts against ongoing leadership transitions. [EU3, EU6, EU8]\n- Financials: NEUTRAL - ECB commentary focused on inflation action and digital euro discussions. [EU1, EU3]\n- Global equity (benchmark): NEUTRAL - Mixed signals from tightening US monetary policy, fluctuating oil prices, and euro-zone productivity discussions. [IR1, GEO1, EU6]\n- Income strategies: NEUTRAL - Mixed interest rate environments provide offsetting income dynamics. [IR1, EU2]\n- Industrial & strategic metals: NEUTRAL - Global critical mineral risks noted but lack direct pricing direction. [GEO2]\n- Leveraged & inverse: NEUTRAL - Driven by underlying asset volatility across shifting Fed and oil updates. [IR1, GEO1]\n- Money market (cash): NEUTRAL - ECB short-term rates follow euro-area policy while the Fed tightens US monetary policy. [IR1, EU2]\n- Precious metals: NEGATIVE - Gold prices faced heavy selling following the Fed's rate hike and signals of more hikes in 2027. [COM1]\n- US bonds: NEGATIVE - The Federal Reserve raised interest rates and signalled further rate hikes in 2027. [IR1, IR7]\n- US equity: NEUTRAL - US equities face pressures from the Federal Reserve's rate hikes despite political demands for rate cuts. [IR1, IR4]\n- No direct evidence (neutral): Defensive sector, Frontier tech, Health care, Home market, Size & style factors\n\nOVERALL\nThe macroeconomic landscape is dominated by the US Federal Reserve raising interest rates and signaling further hikes in 2027 despite direct political pressure from Trump. Meanwhile, the European Central Bank focuses on euro-zone productivity via AI, digital euro developments, and readiness to tackle inflation. Commodity markets face downward pressure from rising US stockpiles and Saudi price cuts to Asia, creating a complex backdrop for global portfolios."
+ },
+ "technical": {
+  "as_of": "2026-12-09",
+  "summary": "Computed in Python by the Technical Analysis agent from adjusted closing prices (T-1 close). tech_score = average percentile rank (0 worst, 1 best) of 6-month and 12-1-month momentum across our ETFs: in our 2022-2026 backtest this was the ONLY indicator with a stable predictive power for the next 5-10 trading days. tech_view: positive = tech_score >= 0.67 AND price above its 50-day average; negative = tech_score <= 0.33 AND below; else neutral. Leveraged/inverse ETFs follow their unleveraged twin (inverse = flipped). breakout_20d, rsi14 and timing_note are weak signals on their own: use them only to time an entry, never as the main reason. Momentum is a probability edge, not a certainty: it often fails at turning points.\n\nTechnical view per theme:\n- Defensive sector: neutral (avg tech_score=0.65, 100% of its ETFs above their 50-day average (STAPLES, DEFENSE))\n- Digital assets: negative (avg tech_score=0.12, 0% of its ETFs above their 50-day average (BITCOIN, CRYPTO EQUITY))\n- Emerging markets: neutral (avg tech_score=0.44, 33% of its ETFs above their 50-day average (INDIA, KOREA, EMMKT, BRAZIL, CHINA LC, CHINA A))\n- Energy & commodities: neutral (avg tech_score=0.90, 0% of its ETFs above their 50-day average (WORLD ENERGY, OIL & GAS E&P))\n- Energy transition: negative (avg tech_score=0.31, 33% of its ETFs above their 50-day average (HYDROGEN, CLEAN ENERGY, URANIUM))\n- Equity / Tech: neutral (avg tech_score=0.72, 40% of its ETFs above their 50-day average (CYBERSEC, BIOTECH, ROBOTICS, SEMIS, NASDAQ))\n- European equity: neutral (avg tech_score=0.65, 100% of its ETFs above their 50-day average (IBEX 35, EUROPE 600, EURO STOXX 50))\n- Financials: neutral (avg tech_score=0.73, 0% of its ETFs above their 50-day average (EURO BANKS))\n- Fixed income / Bonds: neutral (avg tech_score=0.39, 75% of its ETFs above their 50-day average (HIGHY BOND, US TREASURY 20Y, EUR GOVT BOND, GLOBAL AGG BOND))\n- Frontier tech: neutral (avg tech_score=0.32, 50% of its ETFs above their 50-day average (SPACE, QUANTUM))\n- Global equity (benchmark): neutral (avg tech_score=0.68, 0% of its ETFs above their 50-day average (WORLD))\n- Health care: positive (avg tech_score=0.89, 100% of its ETFs above their 50-day average (HEALTH CARE))\n- Home market: positive (avg tech_score=0.81, 100% of its ETFs above their 50-day average (BEL 20))\n- Income strategies: neutral (avg tech_score=0.51, 0% of its ETFs above their 50-day average (NASDAQ INCOME))\n- Industrial & strategic metals: negative (avg tech_score=0.20, 0% of its ETFs above their 50-day average (COPPER MINERS, RARE EARTHS))\n- Precious metals: neutral (avg tech_score=0.36, 33% of its ETFs above their 50-day average (GOLD MINERS, GOLD, SILVER MINERS))\n- Size & style factors: positive (avg tech_score=0.72, 100% of its ETFs above their 50-day average (DIVIDEND LEADERS, WORLD MIN VOL, WORLD SMALL CAP))\n- US equity: neutral (avg tech_score=0.67, 0% of its ETFs above their 50-day average (S&P 500))\n\nTechnical signals per ETF (as of 2026-12-09):\ncode,tech_view,confidence,tech_score,mom_rank,mom_6m_%,mom_12_1_%,vs_ma50_%,rsi14,breakout_20d,behaviour,timing_note\nCYBERSEC,positive,high,0.98,1.0,48.6,50.0,17.1,67.0,False,mixed,-\nBIOTECH,positive,medium,0.94,2.0,37.5,35.6,8.2,64.0,False,mean-reverting,-\nWORLD ENERGY,neutral,-,0.93,3.0,20.2,44.3,-0.0,54.0,False,trending,-\nHEALTH CARE,positive,high,0.89,4.0,26.2,24.0,4.7,58.0,False,mixed,-\nOIL & GAS E&P,neutral,-,0.87,5.0,14.2,31.7,-1.8,49.0,False,trending,-\nBEL 20,positive,high,0.81,6.0,11.1,23.9,7.7,72.0,True,trending,breakout to a 20-day high on high volume; overbought (RSI > 70): risk of buying after a sharp rise\nSTAPLES,positive,medium,0.8,7.0,14.6,21.9,4.4,55.0,False,mean-reverting,-\nDIVIDEND LEADERS,positive,high,0.79,8.0,10.4,23.3,2.7,59.0,False,trending,-\nEURO BANKS,neutral,-,0.73,9.0,0.2,24.3,-0.0,51.0,False,mixed,-\nIBEX 35,positive,medium,0.72,10.0,3.0,21.9,1.3,52.0,False,mean-reverting,-\nEUROPE 600,positive,medium,0.71,11.0,3.9,16.8,2.0,57.0,False,mean-reverting,-\nWORLD MIN VOL,positive,medium,0.7,12.0,15.5,15.5,3.6,63.0,False,mean-reverting,-\nWORLD,neutral,-,0.68,13.0,3.4,16.6,-0.8,50.0,False,mean-reverting,-\nS&P 500,neutral,-,0.67,14.0,3.1,16.7,-1.6,48.0,False,mean-reverting,-\nWORLD SMALL CAP,positive,medium,0.67,14.0,2.2,18.6,1.5,55.0,False,mean-reverting,-\nROBOTICS,neutral,-,0.61,16.0,-7.1,27.0,-6.8,46.0,False,mixed,-\nINDIA,neutral,-,0.6,17.0,15.8,1.2,10.1,73.0,False,mixed,overbought (RSI > 70): risk of buying after a sharp rise\nKOREA,neutral,-,0.6,17.0,-23.6,64.1,-1.5,53.0,False,mean-reverting,-\nSEMIS,neutral,-,0.56,19.0,-28.0,59.6,-11.9,46.0,False,mean-reverting,-\nEURO STOXX 2X,neutral,-,0.51,,-2.9,21.5,0.7,53.0,False,leveraged (follows EURO STOXX 50),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nEMMKT,neutral,-,0.51,20.0,-8.6,19.0,-2.3,50.0,False,mean-reverting,-\nNASDAQ INCOME,neutral,-,0.51,20.0,0.0,13.4,-2.5,50.0,False,mean-reverting,-\nEURO STOXX 50,neutral,-,0.51,20.0,0.0,13.3,0.8,54.0,False,mean-reverting,-\nGOLD MINERS,neutral,-,0.51,20.0,1.1,7.5,1.9,56.0,False,mean-reverting,-\nSTOXX SHORT,neutral,-,0.49,,0.5,-23.2,-1.8,46.0,False,leveraged (follows EURO STOXX 50),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nHYDROGEN,neutral,-,0.49,24.0,-6.0,16.4,1.0,53.0,False,mean-reverting,-\nDEFENSE,neutral,-,0.49,24.0,3.3,-0.6,7.8,66.0,True,trending,breakout to a 20-day high (volume not confirmed)\nNASDAQ,neutral,-,0.49,24.0,-5.3,16.0,-3.8,48.0,False,mean-reverting,-\nNASDAQ 3X,neutral,-,0.49,,-36.6,10.8,-19.7,45.0,False,leveraged (follows NASDAQ),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nHIGHY BOND,neutral,-,0.43,27.0,-1.0,1.4,0.3,52.0,False,mean-reverting,-\nBRAZIL,neutral,-,0.42,28.0,-3.7,7.8,-9.4,45.0,False,trending,-\nUS TREASURY 20Y,neutral,-,0.41,29.0,-1.7,2.3,-1.5,36.0,False,mean-reverting,-\nCOPPER LVG,neutral,-,0.4,30.0,-43.6,21.2,-28.2,40.0,False,leveraged,-\nEUR GOVT BOND,neutral,-,0.37,31.0,-1.1,-1.4,1.7,69.0,False,mean-reverting,-\nCOPPER MINERS,neutral,-,0.36,32.0,-23.7,15.6,-9.7,47.0,False,mixed,-\nCLEAN ENERGY,neutral,-,0.34,33.0,-20.8,14.5,-2.7,48.0,False,mean-reverting,-\nGLOBAL AGG BOND,neutral,-,0.34,33.0,-1.2,-1.4,0.9,60.0,False,mean-reverting,-\nS&P 500 SHORT,neutral,-,0.33,,13.4,0.1,5.8,60.0,False,leveraged (follows S&P 500),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nSPACE,neutral,-,0.32,35.0,-25.2,15.2,1.1,53.0,False,mixed,-\nQUANTUM,negative,medium,0.31,36.0,-16.4,3.7,-0.0,55.0,False,trending,-\nCHINA LC,negative,high,0.3,37.0,-3.4,-5.4,-3.2,42.0,False,trending,-\nGOLD,negative,medium,0.3,37.0,-6.6,-1.2,-1.7,53.0,False,mean-reverting,-\nSILVER MINERS,negative,high,0.28,39.0,-13.7,-0.1,-1.8,54.0,False,mixed,-\nCHINA A,neutral,-,0.23,40.0,-11.8,-1.6,0.2,52.0,False,trending,-\nBITCOIN,negative,high,0.18,41.0,-17.9,-15.0,-28.1,32.0,False,trending,-\nURANIUM,negative,high,0.1,42.0,-28.3,-21.1,-6.0,49.0,False,mixed,-\nCRYPTO EQUITY,negative,medium,0.07,43.0,-45.3,-22.5,-18.8,43.0,False,mean-reverting,-\nRARE EARTHS,negative,high,0.04,44.0,-50.6,-23.1,-11.3,43.0,False,trending,-\nPALLADIUM LVG,negative,medium,0.02,45.0,-56.7,-68.8,-18.5,44.0,False,leveraged,-\nOVERNIGHT CASH,neutral,-,,,1.3,2.3,,,False,cash-like,-\n",
+  "theme_views": {
+   "Defensive sector": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.65, 100% of its ETFs above their 50-day average (STAPLES, DEFENSE)",
+    "sources": [
+     "STAPLES",
+     "DEFENSE"
+    ]
+   },
+   "Digital assets": {
+    "view": "negative",
+    "reason": "avg tech_score=0.12, 0% of its ETFs above their 50-day average (BITCOIN, CRYPTO EQUITY)",
+    "sources": [
+     "BITCOIN",
+     "CRYPTO EQUITY"
+    ]
+   },
+   "Emerging markets": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.44, 33% of its ETFs above their 50-day average (INDIA, KOREA, EMMKT, BRAZIL, CHINA LC, CHINA A)",
+    "sources": [
+     "INDIA",
+     "KOREA",
+     "EMMKT",
+     "BRAZIL",
+     "CHINA LC",
+     "CHINA A"
+    ]
+   },
+   "Energy & commodities": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.90, 0% of its ETFs above their 50-day average (WORLD ENERGY, OIL & GAS E&P)",
+    "sources": [
+     "WORLD ENERGY",
+     "OIL & GAS E&P"
+    ]
+   },
+   "Energy transition": {
+    "view": "negative",
+    "reason": "avg tech_score=0.31, 33% of its ETFs above their 50-day average (HYDROGEN, CLEAN ENERGY, URANIUM)",
+    "sources": [
+     "HYDROGEN",
+     "CLEAN ENERGY",
+     "URANIUM"
+    ]
+   },
+   "Equity / Tech": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.72, 40% of its ETFs above their 50-day average (CYBERSEC, BIOTECH, ROBOTICS, SEMIS, NASDAQ)",
+    "sources": [
+     "CYBERSEC",
+     "BIOTECH",
+     "ROBOTICS",
+     "SEMIS",
+     "NASDAQ"
+    ]
+   },
+   "European equity": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.65, 100% of its ETFs above their 50-day average (IBEX 35, EUROPE 600, EURO STOXX 50)",
+    "sources": [
+     "IBEX 35",
+     "EUROPE 600",
+     "EURO STOXX 50"
+    ]
+   },
+   "Financials": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.73, 0% of its ETFs above their 50-day average (EURO BANKS)",
+    "sources": [
+     "EURO BANKS"
+    ]
+   },
+   "Fixed income / Bonds": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.39, 75% of its ETFs above their 50-day average (HIGHY BOND, US TREASURY 20Y, EUR GOVT BOND, GLOBAL AGG BOND)",
+    "sources": [
+     "HIGHY BOND",
+     "US TREASURY 20Y",
+     "EUR GOVT BOND",
+     "GLOBAL AGG BOND"
+    ]
+   },
+   "Frontier tech": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.32, 50% of its ETFs above their 50-day average (SPACE, QUANTUM)",
+    "sources": [
+     "SPACE",
+     "QUANTUM"
+    ]
+   },
+   "Global equity (benchmark)": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.68, 0% of its ETFs above their 50-day average (WORLD)",
+    "sources": [
+     "WORLD"
+    ]
+   },
+   "Health care": {
+    "view": "positive",
+    "reason": "avg tech_score=0.89, 100% of its ETFs above their 50-day average (HEALTH CARE)",
+    "sources": [
+     "HEALTH CARE"
+    ]
+   },
+   "Home market": {
+    "view": "positive",
+    "reason": "avg tech_score=0.81, 100% of its ETFs above their 50-day average (BEL 20)",
+    "sources": [
+     "BEL 20"
+    ]
+   },
+   "Income strategies": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.51, 0% of its ETFs above their 50-day average (NASDAQ INCOME)",
+    "sources": [
+     "NASDAQ INCOME"
+    ]
+   },
+   "Industrial & strategic metals": {
+    "view": "negative",
+    "reason": "avg tech_score=0.20, 0% of its ETFs above their 50-day average (COPPER MINERS, RARE EARTHS)",
+    "sources": [
+     "COPPER MINERS",
+     "RARE EARTHS"
+    ]
+   },
+   "Precious metals": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.36, 33% of its ETFs above their 50-day average (GOLD MINERS, GOLD, SILVER MINERS)",
+    "sources": [
+     "GOLD MINERS",
+     "GOLD",
+     "SILVER MINERS"
+    ]
+   },
+   "Size & style factors": {
+    "view": "positive",
+    "reason": "avg tech_score=0.72, 100% of its ETFs above their 50-day average (DIVIDEND LEADERS, WORLD MIN VOL, WORLD SMALL CAP)",
+    "sources": [
+     "DIVIDEND LEADERS",
+     "WORLD MIN VOL",
+     "WORLD SMALL CAP"
+    ]
+   },
+   "US equity": {
+    "view": "neutral",
+    "reason": "avg tech_score=0.67, 0% of its ETFs above their 50-day average (S&P 500)",
+    "sources": [
+     "S&P 500"
+    ]
+   }
+  },
+  "error": null,
+  "signals": [
+   {
+    "code": "CYBERSEC",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Equity / Tech",
+    "leverage": 1,
+    "behaviour": "mixed",
+    "mom_12_1_%": 50.0,
+    "mom_6m_%": 48.6,
+    "vs_ma50_%": 17.1,
+    "rsi14": 67.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.83,
+    "tech_score": 0.98,
+    "mom_rank": 1.0,
+    "tech_view": "positive",
+    "confidence": "high",
+    "timing_note": "-",
+    "reason": "tech_score=0.98 (momentum rank 1 of 45), mom_6m=48.6%, mom_12_1=50.0%, vs_ma50=17.1%, rsi14=67"
+   },
+   {
+    "code": "BIOTECH",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Equity / Tech",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 35.6,
+    "mom_6m_%": 37.5,
+    "vs_ma50_%": 8.2,
+    "rsi14": 64.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.23,
+    "tech_score": 0.94,
+    "mom_rank": 2.0,
+    "tech_view": "positive",
+    "confidence": "medium",
+    "timing_note": "-",
+    "reason": "tech_score=0.94 (momentum rank 2 of 45), mom_6m=37.5%, mom_12_1=35.6%, vs_ma50=8.2%, rsi14=64"
+   },
+   {
+    "code": "WORLD ENERGY",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Energy & commodities",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": 44.3,
+    "mom_6m_%": 20.2,
+    "vs_ma50_%": 0.0,
+    "rsi14": 54.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.77,
+    "tech_score": 0.93,
+    "mom_rank": 3.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.93 (momentum rank 3 of 45), mom_6m=20.2%, mom_12_1=44.3%, vs_ma50=-0.0%, rsi14=54"
+   },
+   {
+    "code": "HEALTH CARE",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Health care",
+    "leverage": 1,
+    "behaviour": "mixed",
+    "mom_12_1_%": 24.0,
+    "mom_6m_%": 26.2,
+    "vs_ma50_%": 4.7,
+    "rsi14": 58.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.74,
+    "tech_score": 0.89,
+    "mom_rank": 4.0,
+    "tech_view": "positive",
+    "confidence": "high",
+    "timing_note": "-",
+    "reason": "tech_score=0.89 (momentum rank 4 of 45), mom_6m=26.2%, mom_12_1=24.0%, vs_ma50=4.7%, rsi14=58"
+   },
+   {
+    "code": "OIL & GAS E&P",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Energy & commodities",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": 31.7,
+    "mom_6m_%": 14.2,
+    "vs_ma50_%": -1.8,
+    "rsi14": 49.0,
+    "breakout_20d": false,
+    "volume_ratio": 1.61,
+    "tech_score": 0.87,
+    "mom_rank": 5.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.87 (momentum rank 5 of 45), mom_6m=14.2%, mom_12_1=31.7%, vs_ma50=-1.8%, rsi14=49"
+   },
+   {
+    "code": "BEL 20",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Home market",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": 23.9,
+    "mom_6m_%": 11.1,
+    "vs_ma50_%": 7.7,
+    "rsi14": 72.0,
+    "breakout_20d": true,
+    "volume_ratio": 3.65,
+    "tech_score": 0.81,
+    "mom_rank": 6.0,
+    "tech_view": "positive",
+    "confidence": "high",
+    "timing_note": "breakout to a 20-day high on high volume; overbought (RSI > 70): risk of buying after a sharp rise",
+    "reason": "tech_score=0.81 (momentum rank 6 of 45), mom_6m=11.1%, mom_12_1=23.9%, vs_ma50=7.7%, rsi14=72"
+   },
+   {
+    "code": "STAPLES",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Defensive sector",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 21.9,
+    "mom_6m_%": 14.6,
+    "vs_ma50_%": 4.4,
+    "rsi14": 55.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.72,
+    "tech_score": 0.8,
+    "mom_rank": 7.0,
+    "tech_view": "positive",
+    "confidence": "medium",
+    "timing_note": "-",
+    "reason": "tech_score=0.80 (momentum rank 7 of 45), mom_6m=14.6%, mom_12_1=21.9%, vs_ma50=4.4%, rsi14=55"
+   },
+   {
+    "code": "DIVIDEND LEADERS",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Size & style factors",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": 23.3,
+    "mom_6m_%": 10.4,
+    "vs_ma50_%": 2.7,
+    "rsi14": 59.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.29,
+    "tech_score": 0.79,
+    "mom_rank": 8.0,
+    "tech_view": "positive",
+    "confidence": "high",
+    "timing_note": "-",
+    "reason": "tech_score=0.79 (momentum rank 8 of 45), mom_6m=10.4%, mom_12_1=23.3%, vs_ma50=2.7%, rsi14=59"
+   },
+   {
+    "code": "EURO BANKS",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Financials",
+    "leverage": 1,
+    "behaviour": "mixed",
+    "mom_12_1_%": 24.3,
+    "mom_6m_%": 0.2,
+    "vs_ma50_%": 0.0,
+    "rsi14": 51.0,
+    "breakout_20d": false,
+    "volume_ratio": 2.34,
+    "tech_score": 0.73,
+    "mom_rank": 9.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.73 (momentum rank 9 of 45), mom_6m=0.2%, mom_12_1=24.3%, vs_ma50=-0.0%, rsi14=51"
+   },
+   {
+    "code": "IBEX 35",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "European equity",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 21.9,
+    "mom_6m_%": 3.0,
+    "vs_ma50_%": 1.3,
+    "rsi14": 52.0,
+    "breakout_20d": false,
+    "volume_ratio": 1.17,
+    "tech_score": 0.72,
+    "mom_rank": 10.0,
+    "tech_view": "positive",
+    "confidence": "medium",
+    "timing_note": "-",
+    "reason": "tech_score=0.72 (momentum rank 10 of 45), mom_6m=3.0%, mom_12_1=21.9%, vs_ma50=1.3%, rsi14=52"
+   },
+   {
+    "code": "EUROPE 600",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "European equity",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 16.8,
+    "mom_6m_%": 3.9,
+    "vs_ma50_%": 2.0,
+    "rsi14": 57.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.89,
+    "tech_score": 0.71,
+    "mom_rank": 11.0,
+    "tech_view": "positive",
+    "confidence": "medium",
+    "timing_note": "-",
+    "reason": "tech_score=0.71 (momentum rank 11 of 45), mom_6m=3.9%, mom_12_1=16.8%, vs_ma50=2.0%, rsi14=57"
+   },
+   {
+    "code": "WORLD MIN VOL",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Size & style factors",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 15.5,
+    "mom_6m_%": 15.5,
+    "vs_ma50_%": 3.6,
+    "rsi14": 63.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.31,
+    "tech_score": 0.7,
+    "mom_rank": 12.0,
+    "tech_view": "positive",
+    "confidence": "medium",
+    "timing_note": "-",
+    "reason": "tech_score=0.70 (momentum rank 12 of 45), mom_6m=15.5%, mom_12_1=15.5%, vs_ma50=3.6%, rsi14=63"
+   },
+   {
+    "code": "WORLD",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Global equity (benchmark)",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 16.6,
+    "mom_6m_%": 3.4,
+    "vs_ma50_%": -0.8,
+    "rsi14": 50.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.36,
+    "tech_score": 0.68,
+    "mom_rank": 13.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.68 (momentum rank 13 of 45), mom_6m=3.4%, mom_12_1=16.6%, vs_ma50=-0.8%, rsi14=50"
+   },
+   {
+    "code": "S&P 500",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "US equity",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 16.7,
+    "mom_6m_%": 3.1,
+    "vs_ma50_%": -1.6,
+    "rsi14": 48.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.68,
+    "tech_score": 0.67,
+    "mom_rank": 14.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.67 (momentum rank 14 of 45), mom_6m=3.1%, mom_12_1=16.7%, vs_ma50=-1.6%, rsi14=48"
+   },
+   {
+    "code": "WORLD SMALL CAP",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Size & style factors",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 18.6,
+    "mom_6m_%": 2.2,
+    "vs_ma50_%": 1.5,
+    "rsi14": 55.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.35,
+    "tech_score": 0.67,
+    "mom_rank": 14.0,
+    "tech_view": "positive",
+    "confidence": "medium",
+    "timing_note": "-",
+    "reason": "tech_score=0.67 (momentum rank 14 of 45), mom_6m=2.2%, mom_12_1=18.6%, vs_ma50=1.5%, rsi14=55"
+   },
+   {
+    "code": "ROBOTICS",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Equity / Tech",
+    "leverage": 1,
+    "behaviour": "mixed",
+    "mom_12_1_%": 27.0,
+    "mom_6m_%": -7.1,
+    "vs_ma50_%": -6.8,
+    "rsi14": 46.0,
+    "breakout_20d": false,
+    "volume_ratio": 1.75,
+    "tech_score": 0.61,
+    "mom_rank": 16.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.61 (momentum rank 16 of 45), mom_6m=-7.1%, mom_12_1=27.0%, vs_ma50=-6.8%, rsi14=46"
+   },
+   {
+    "code": "INDIA",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Emerging markets",
+    "leverage": 1,
+    "behaviour": "mixed",
+    "mom_12_1_%": 1.2,
+    "mom_6m_%": 15.8,
+    "vs_ma50_%": 10.1,
+    "rsi14": 73.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.34,
+    "tech_score": 0.6,
+    "mom_rank": 17.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "overbought (RSI > 70): risk of buying after a sharp rise",
+    "reason": "tech_score=0.60 (momentum rank 17 of 45), mom_6m=15.8%, mom_12_1=1.2%, vs_ma50=10.1%, rsi14=73"
+   },
+   {
+    "code": "KOREA",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Emerging markets",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 64.1,
+    "mom_6m_%": -23.6,
+    "vs_ma50_%": -1.5,
+    "rsi14": 53.0,
+    "breakout_20d": false,
+    "volume_ratio": 1.01,
+    "tech_score": 0.6,
+    "mom_rank": 17.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.60 (momentum rank 17 of 45), mom_6m=-23.6%, mom_12_1=64.1%, vs_ma50=-1.5%, rsi14=53"
+   },
+   {
+    "code": "SEMIS",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Equity / Tech",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 59.6,
+    "mom_6m_%": -28.0,
+    "vs_ma50_%": -11.9,
+    "rsi14": 46.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.36,
+    "tech_score": 0.56,
+    "mom_rank": 19.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.56 (momentum rank 19 of 45), mom_6m=-28.0%, mom_12_1=59.6%, vs_ma50=-11.9%, rsi14=46"
+   },
+   {
+    "code": "EURO STOXX 2X",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Leveraged & inverse",
+    "leverage": 2,
+    "behaviour": "leveraged (follows EURO STOXX 50)",
+    "mom_12_1_%": 21.5,
+    "mom_6m_%": -2.9,
+    "vs_ma50_%": 0.7,
+    "rsi14": 53.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.06,
+    "tech_score": 0.51,
+    "mom_rank": null,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "daily-reset leverage: losses compound when the market goes sideways, hold only short term",
+    "reason": "leveraged EURO STOXX 50: EURO STOXX 50 view is neutral (tech_score=0.51 (momentum rank 20 of 45), mom_6m=0.0%, mom_12_1=13.3%, vs_ma50=0.8%, rsi14=54)"
+   },
+   {
+    "code": "EMMKT",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Emerging markets",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 19.0,
+    "mom_6m_%": -8.6,
+    "vs_ma50_%": -2.3,
+    "rsi14": 50.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.79,
+    "tech_score": 0.51,
+    "mom_rank": 20.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.51 (momentum rank 20 of 45), mom_6m=-8.6%, mom_12_1=19.0%, vs_ma50=-2.3%, rsi14=50"
+   },
+   {
+    "code": "NASDAQ INCOME",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Income strategies",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 13.4,
+    "mom_6m_%": 0.0,
+    "vs_ma50_%": -2.5,
+    "rsi14": 50.0,
+    "breakout_20d": false,
+    "volume_ratio": 1.23,
+    "tech_score": 0.51,
+    "mom_rank": 20.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.51 (momentum rank 20 of 45), mom_6m=0.0%, mom_12_1=13.4%, vs_ma50=-2.5%, rsi14=50"
+   },
+   {
+    "code": "EURO STOXX 50",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "European equity",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 13.3,
+    "mom_6m_%": 0.0,
+    "vs_ma50_%": 0.8,
+    "rsi14": 54.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.46,
+    "tech_score": 0.51,
+    "mom_rank": 20.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.51 (momentum rank 20 of 45), mom_6m=0.0%, mom_12_1=13.3%, vs_ma50=0.8%, rsi14=54"
+   },
+   {
+    "code": "GOLD MINERS",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Precious metals",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 7.5,
+    "mom_6m_%": 1.1,
+    "vs_ma50_%": 1.9,
+    "rsi14": 56.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.87,
+    "tech_score": 0.51,
+    "mom_rank": 20.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.51 (momentum rank 20 of 45), mom_6m=1.1%, mom_12_1=7.5%, vs_ma50=1.9%, rsi14=56"
+   },
+   {
+    "code": "STOXX SHORT",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Leveraged & inverse",
+    "leverage": -2,
+    "behaviour": "leveraged (follows EURO STOXX 50)",
+    "mom_12_1_%": -23.2,
+    "mom_6m_%": 0.5,
+    "vs_ma50_%": -1.8,
+    "rsi14": 46.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.12,
+    "tech_score": 0.49,
+    "mom_rank": null,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "daily-reset leverage: losses compound when the market goes sideways, hold only short term",
+    "reason": "inverse of EURO STOXX 50: EURO STOXX 50 view is neutral (tech_score=0.51 (momentum rank 20 of 45), mom_6m=0.0%, mom_12_1=13.3%, vs_ma50=0.8%, rsi14=54)"
+   },
+   {
+    "code": "HYDROGEN",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Energy transition",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 16.4,
+    "mom_6m_%": -6.0,
+    "vs_ma50_%": 1.0,
+    "rsi14": 53.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.52,
+    "tech_score": 0.49,
+    "mom_rank": 24.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.49 (momentum rank 24 of 45), mom_6m=-6.0%, mom_12_1=16.4%, vs_ma50=1.0%, rsi14=53"
+   },
+   {
+    "code": "DEFENSE",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Defensive sector",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": -0.6,
+    "mom_6m_%": 3.3,
+    "vs_ma50_%": 7.8,
+    "rsi14": 66.0,
+    "breakout_20d": true,
+    "volume_ratio": 0.72,
+    "tech_score": 0.49,
+    "mom_rank": 24.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "breakout to a 20-day high (volume not confirmed)",
+    "reason": "tech_score=0.49 (momentum rank 24 of 45), mom_6m=3.3%, mom_12_1=-0.6%, vs_ma50=7.8%, rsi14=66"
+   },
+   {
+    "code": "NASDAQ",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Equity / Tech",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 16.0,
+    "mom_6m_%": -5.3,
+    "vs_ma50_%": -3.8,
+    "rsi14": 48.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.48,
+    "tech_score": 0.49,
+    "mom_rank": 24.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.49 (momentum rank 24 of 45), mom_6m=-5.3%, mom_12_1=16.0%, vs_ma50=-3.8%, rsi14=48"
+   },
+   {
+    "code": "NASDAQ 3X",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Leveraged & inverse",
+    "leverage": 3,
+    "behaviour": "leveraged (follows NASDAQ)",
+    "mom_12_1_%": 10.8,
+    "mom_6m_%": -36.6,
+    "vs_ma50_%": -19.7,
+    "rsi14": 45.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.41,
+    "tech_score": 0.49,
+    "mom_rank": null,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "daily-reset leverage: losses compound when the market goes sideways, hold only short term",
+    "reason": "leveraged NASDAQ: NASDAQ view is neutral (tech_score=0.49 (momentum rank 24 of 45), mom_6m=-5.3%, mom_12_1=16.0%, vs_ma50=-3.8%, rsi14=48)"
+   },
+   {
+    "code": "HIGHY BOND",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Fixed income / Bonds",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 1.4,
+    "mom_6m_%": -1.0,
+    "vs_ma50_%": 0.3,
+    "rsi14": 52.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.14,
+    "tech_score": 0.43,
+    "mom_rank": 27.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.43 (momentum rank 27 of 45), mom_6m=-1.0%, mom_12_1=1.4%, vs_ma50=0.3%, rsi14=52"
+   },
+   {
+    "code": "BRAZIL",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Emerging markets",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": 7.8,
+    "mom_6m_%": -3.7,
+    "vs_ma50_%": -9.4,
+    "rsi14": 45.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.46,
+    "tech_score": 0.42,
+    "mom_rank": 28.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.42 (momentum rank 28 of 45), mom_6m=-3.7%, mom_12_1=7.8%, vs_ma50=-9.4%, rsi14=45"
+   },
+   {
+    "code": "US TREASURY 20Y",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Fixed income / Bonds",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 2.3,
+    "mom_6m_%": -1.7,
+    "vs_ma50_%": -1.5,
+    "rsi14": 36.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.48,
+    "tech_score": 0.41,
+    "mom_rank": 29.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.41 (momentum rank 29 of 45), mom_6m=-1.7%, mom_12_1=2.3%, vs_ma50=-1.5%, rsi14=36"
+   },
+   {
+    "code": "COPPER LVG",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Leveraged & inverse",
+    "leverage": 3,
+    "behaviour": "leveraged",
+    "mom_12_1_%": 21.2,
+    "mom_6m_%": -43.6,
+    "vs_ma50_%": -28.2,
+    "rsi14": 40.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.2,
+    "tech_score": 0.4,
+    "mom_rank": 30.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.40 (momentum rank 30 of 45), mom_6m=-43.6%, mom_12_1=21.2%, vs_ma50=-28.2%, rsi14=40"
+   },
+   {
+    "code": "EUR GOVT BOND",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Fixed income / Bonds",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": -1.4,
+    "mom_6m_%": -1.1,
+    "vs_ma50_%": 1.7,
+    "rsi14": 69.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.49,
+    "tech_score": 0.37,
+    "mom_rank": 31.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.37 (momentum rank 31 of 45), mom_6m=-1.1%, mom_12_1=-1.4%, vs_ma50=1.7%, rsi14=69"
+   },
+   {
+    "code": "COPPER MINERS",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Industrial & strategic metals",
+    "leverage": 1,
+    "behaviour": "mixed",
+    "mom_12_1_%": 15.6,
+    "mom_6m_%": -23.7,
+    "vs_ma50_%": -9.7,
+    "rsi14": 47.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.21,
+    "tech_score": 0.36,
+    "mom_rank": 32.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.36 (momentum rank 32 of 45), mom_6m=-23.7%, mom_12_1=15.6%, vs_ma50=-9.7%, rsi14=47"
+   },
+   {
+    "code": "CLEAN ENERGY",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Energy transition",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": 14.5,
+    "mom_6m_%": -20.8,
+    "vs_ma50_%": -2.7,
+    "rsi14": 48.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.5,
+    "tech_score": 0.34,
+    "mom_rank": 33.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.34 (momentum rank 33 of 45), mom_6m=-20.8%, mom_12_1=14.5%, vs_ma50=-2.7%, rsi14=48"
+   },
+   {
+    "code": "GLOBAL AGG BOND",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Fixed income / Bonds",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": -1.4,
+    "mom_6m_%": -1.2,
+    "vs_ma50_%": 0.9,
+    "rsi14": 60.0,
+    "breakout_20d": false,
+    "volume_ratio": 1.38,
+    "tech_score": 0.34,
+    "mom_rank": 33.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.34 (momentum rank 33 of 45), mom_6m=-1.2%, mom_12_1=-1.4%, vs_ma50=0.9%, rsi14=60"
+   },
+   {
+    "code": "S&P 500 SHORT",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Leveraged & inverse",
+    "leverage": -1,
+    "behaviour": "leveraged (follows S&P 500)",
+    "mom_12_1_%": 0.1,
+    "mom_6m_%": 13.4,
+    "vs_ma50_%": 5.8,
+    "rsi14": 60.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.28,
+    "tech_score": 0.33,
+    "mom_rank": null,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "daily-reset leverage: losses compound when the market goes sideways, hold only short term",
+    "reason": "inverse of S&P 500: S&P 500 view is neutral (tech_score=0.67 (momentum rank 14 of 45), mom_6m=3.1%, mom_12_1=16.7%, vs_ma50=-1.6%, rsi14=48)"
+   },
+   {
+    "code": "SPACE",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Frontier tech",
+    "leverage": 1,
+    "behaviour": "mixed",
+    "mom_12_1_%": 15.2,
+    "mom_6m_%": -25.2,
+    "vs_ma50_%": 1.1,
+    "rsi14": 53.0,
+    "breakout_20d": false,
+    "volume_ratio": 1.12,
+    "tech_score": 0.32,
+    "mom_rank": 35.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.32 (momentum rank 35 of 45), mom_6m=-25.2%, mom_12_1=15.2%, vs_ma50=1.1%, rsi14=53"
+   },
+   {
+    "code": "QUANTUM",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Frontier tech",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": 3.7,
+    "mom_6m_%": -16.4,
+    "vs_ma50_%": 0.0,
+    "rsi14": 55.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.54,
+    "tech_score": 0.31,
+    "mom_rank": 36.0,
+    "tech_view": "negative",
+    "confidence": "medium",
+    "timing_note": "-",
+    "reason": "tech_score=0.31 (momentum rank 36 of 45), mom_6m=-16.4%, mom_12_1=3.7%, vs_ma50=-0.0%, rsi14=55"
+   },
+   {
+    "code": "CHINA LC",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Emerging markets",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": -5.4,
+    "mom_6m_%": -3.4,
+    "vs_ma50_%": -3.2,
+    "rsi14": 42.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.27,
+    "tech_score": 0.3,
+    "mom_rank": 37.0,
+    "tech_view": "negative",
+    "confidence": "high",
+    "timing_note": "-",
+    "reason": "tech_score=0.30 (momentum rank 37 of 45), mom_6m=-3.4%, mom_12_1=-5.4%, vs_ma50=-3.2%, rsi14=42"
+   },
+   {
+    "code": "GOLD",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Precious metals",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": -1.2,
+    "mom_6m_%": -6.6,
+    "vs_ma50_%": -1.7,
+    "rsi14": 53.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.69,
+    "tech_score": 0.3,
+    "mom_rank": 37.0,
+    "tech_view": "negative",
+    "confidence": "medium",
+    "timing_note": "-",
+    "reason": "tech_score=0.30 (momentum rank 37 of 45), mom_6m=-6.6%, mom_12_1=-1.2%, vs_ma50=-1.7%, rsi14=53"
+   },
+   {
+    "code": "SILVER MINERS",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Precious metals",
+    "leverage": 1,
+    "behaviour": "mixed",
+    "mom_12_1_%": -0.1,
+    "mom_6m_%": -13.7,
+    "vs_ma50_%": -1.8,
+    "rsi14": 54.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.46,
+    "tech_score": 0.28,
+    "mom_rank": 39.0,
+    "tech_view": "negative",
+    "confidence": "high",
+    "timing_note": "-",
+    "reason": "tech_score=0.28 (momentum rank 39 of 45), mom_6m=-13.7%, mom_12_1=-0.1%, vs_ma50=-1.8%, rsi14=54"
+   },
+   {
+    "code": "CHINA A",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Emerging markets",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": -1.6,
+    "mom_6m_%": -11.8,
+    "vs_ma50_%": 0.2,
+    "rsi14": 52.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.37,
+    "tech_score": 0.23,
+    "mom_rank": 40.0,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "tech_score=0.23 (momentum rank 40 of 45), mom_6m=-11.8%, mom_12_1=-1.6%, vs_ma50=0.2%, rsi14=52"
+   },
+   {
+    "code": "BITCOIN",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Digital assets",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": -15.0,
+    "mom_6m_%": -17.9,
+    "vs_ma50_%": -28.1,
+    "rsi14": 32.0,
+    "breakout_20d": false,
+    "volume_ratio": 1.27,
+    "tech_score": 0.18,
+    "mom_rank": 41.0,
+    "tech_view": "negative",
+    "confidence": "high",
+    "timing_note": "-",
+    "reason": "tech_score=0.18 (momentum rank 41 of 45), mom_6m=-17.9%, mom_12_1=-15.0%, vs_ma50=-28.1%, rsi14=32"
+   },
+   {
+    "code": "URANIUM",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Energy transition",
+    "leverage": 1,
+    "behaviour": "mixed",
+    "mom_12_1_%": -21.1,
+    "mom_6m_%": -28.3,
+    "vs_ma50_%": -6.0,
+    "rsi14": 49.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.65,
+    "tech_score": 0.1,
+    "mom_rank": 42.0,
+    "tech_view": "negative",
+    "confidence": "high",
+    "timing_note": "-",
+    "reason": "tech_score=0.10 (momentum rank 42 of 45), mom_6m=-28.3%, mom_12_1=-21.1%, vs_ma50=-6.0%, rsi14=49"
+   },
+   {
+    "code": "CRYPTO EQUITY",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Digital assets",
+    "leverage": 1,
+    "behaviour": "mean-reverting",
+    "mom_12_1_%": -22.5,
+    "mom_6m_%": -45.3,
+    "vs_ma50_%": -18.8,
+    "rsi14": 43.0,
+    "breakout_20d": false,
+    "volume_ratio": 1.54,
+    "tech_score": 0.07,
+    "mom_rank": 43.0,
+    "tech_view": "negative",
+    "confidence": "medium",
+    "timing_note": "-",
+    "reason": "tech_score=0.07 (momentum rank 43 of 45), mom_6m=-45.3%, mom_12_1=-22.5%, vs_ma50=-18.8%, rsi14=43"
+   },
+   {
+    "code": "RARE EARTHS",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Industrial & strategic metals",
+    "leverage": 1,
+    "behaviour": "trending",
+    "mom_12_1_%": -23.1,
+    "mom_6m_%": -50.6,
+    "vs_ma50_%": -11.3,
+    "rsi14": 43.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.27,
+    "tech_score": 0.04,
+    "mom_rank": 44.0,
+    "tech_view": "negative",
+    "confidence": "high",
+    "timing_note": "-",
+    "reason": "tech_score=0.04 (momentum rank 44 of 45), mom_6m=-50.6%, mom_12_1=-23.1%, vs_ma50=-11.3%, rsi14=43"
+   },
+   {
+    "code": "PALLADIUM LVG",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Leveraged & inverse",
+    "leverage": 2,
+    "behaviour": "leveraged",
+    "mom_12_1_%": -68.8,
+    "mom_6m_%": -56.7,
+    "vs_ma50_%": -18.5,
+    "rsi14": 44.0,
+    "breakout_20d": false,
+    "volume_ratio": 0.34,
+    "tech_score": 0.02,
+    "mom_rank": 45.0,
+    "tech_view": "negative",
+    "confidence": "medium",
+    "timing_note": "-",
+    "reason": "tech_score=0.02 (momentum rank 45 of 45), mom_6m=-56.7%, mom_12_1=-68.8%, vs_ma50=-18.5%, rsi14=44"
+   },
+   {
+    "code": "OVERNIGHT CASH",
+    "as_of": "2026-12-09T00:00:00.000",
+    "theme": "Money market (cash)",
+    "leverage": 1,
+    "behaviour": "cash-like",
+    "mom_12_1_%": 2.3,
+    "mom_6m_%": 1.3,
+    "vs_ma50_%": null,
+    "rsi14": null,
+    "breakout_20d": false,
+    "volume_ratio": 0.62,
+    "tech_score": null,
+    "mom_rank": null,
+    "tech_view": "neutral",
+    "confidence": "-",
+    "timing_note": "-",
+    "reason": "money market: no technical signal"
+   }
+  ]
+ },
+ "rules": {
+  "weights": {
+   "OVERNIGHT CASH": 0.25,
+   "CYBERSEC": 0.1875,
+   "WORLD ENERGY": 0.1875,
+   "HEALTH CARE": 0.1875,
+   "BEL 20": 0.1875
+  },
+  "explanation": "top momentum: CYBERSEC (tech_score=0.98), WORLD ENERGY (tech_score=0.93), HEALTH CARE (tech_score=0.89), BEL 20 (tech_score=0.81)"
+ },
+ "real_trading_day": true,
+ "weights": {
+  "OVERNIGHT CASH": 0.4531,
+  "HEALTH CARE": 0.1986,
+  "STAPLES": 0.1483,
+  "WORLD": 0.12,
+  "S&P 500 SHORT": 0.08
+ },
+ "ai_weights": {
+  "OVERNIGHT CASH": 0.35,
+  "WORLD": 0.2,
+  "HEALTH CARE": 0.2,
+  "STAPLES": 0.15,
+  "WORLD ENERGY": 0.1
+ },
+ "reasons": {
+  "OVERNIGHT CASH": "Data: ret_3m=0.7%, vol_3m=0.1%, tech_view=neutral, max_weight_%=100.0 | Macro: none | Judgement: Maintain substantial defensive allocation to comply with rules and preserve capital amidst rising US rates [IR1].",
+  "WORLD": "Data: ret_3m=1.3%, tech_score=0.68, tech_view=neutral, vs_ma50_=-0.8%, max_weight_%=20.0 | Macro: Mixed signals from tightening US monetary policy, fluctuating oil prices, and euro-zone productivity discussions [IR1, GEO1, EU6] | Judgement: Core global equity holding providing broad market exposure aligned with our balanced risk profile.",
+  "HEALTH CARE": "Data: ret_3m=19.3%, tech_score=0.89, tech_view=positive, vs_ma50_=4.7%, max_weight_%=20.0 | Macro: none | Judgement: Strong technical momentum and defensive characteristics provide stable growth under uncertain macroeconomic conditions.",
+  "STAPLES": "Data: ret_3m=17.5%, tech_score=0.8, tech_view=positive, vs_ma50_=4.4%, max_weight_%=20.0 | Macro: none | Judgement: Solid positive technical score and defensive sector traits offer downside protection and steady performance.",
+  "WORLD ENERGY": "Data: ret_3m=4.1%, tech_score=0.93, tech_view=neutral, vs_ma50_=-0.0%, max_weight_%=20.0 | Macro: Oil prices dropped due to rising US crude stockpiles and Saudi Arabia cutting oil prices to Asia [GEO1, COM6] | Judgement: Contrary to macro view because the technical momentum remains very high (tech_score=0.93), supporting a reduced tactical allocation."
+ },
+ "memo": "1) Market view: The macroeconomic landscape is shaped by the US Federal Reserve raising interest rates and signalling further hikes in 2027 [IR1, IR7], while the ECB focuses on euro-zone productivity and inflation [EU3, EU6]. Energy commodities face downward pressure [GEO1, COM6]. 2) Main choices: We maintain OVERNIGHT CASH (35.3%) to ensure strict compliance with defensive limits, retain WORLD (20%) as our core benchmark, and keep HEALTH CARE (20%) and STAPLES (15%) for their strong positive momentum and defensive qualities. WORLD ENERGY is reduced to 10% due to negative oil news counterbalanced by strong technical scores. 3) How the portfolio differs from WORLD: It incorporates a higher defensive cash buffer and overweights non-cyclical, high-momentum sectors like health care and consumer staples. 4) Key risks: Escalating monetary tightening by the Fed and sudden commodity price swings. 5) What would make us change: Shifts in central bank rate trajectories or significant reversals in sector momentum indicators. 6) Themes with a positive macro view not used: None, as no themes hold an explicitly positive macro view in the dataset. 7) ETFs where views disagree: WORLD Energy exhibits a negative macro view due to lower oil prices [GEO1, COM6], but a positive technical view/score (0.93); we weighed this by retaining a moderate 10% allocation based on technical momentum.",
+ "pm_attempts": 1,
+ "pm_error": null,
+ "pm_errors": [],
+ "pm_history": [
+  {
+   "attempt": 1,
+   "model": "gemini-3.5-flash-lite",
+   "weights": {
+    "OVERNIGHT CASH": 0.35,
+    "WORLD": 0.2,
+    "HEALTH CARE": 0.2,
+    "STAPLES": 0.15,
+    "WORLD ENERGY": 0.1
+   },
+   "errors": [],
+   "prompt": "ROLE\nYou are the Portfolio Manager agent of a student team managing a virtual ETF portfolio of about 10,000 EUR\nin the Belfius ReBel competition. Risk profile: BALANCED. You do not execute anything: you propose, humans approve.\n\nOBJECTIVE\nPropose the target portfolio weights for the period until the next trading days (competition ends on 23 December 2026),\ncombining the macro view, the market metrics and the technical signals, and explain every choice.\n\nINPUTS\n1) Macro/News view, written by another AI agent from news headlines (facts cite headline ids like [IR2]).\n   Treat it critically: it can be wrong.\nFACTS (from the headlines)\n- The US Federal Reserve raised interest rates in its final meeting of the year despite pressure from Trump to cut, with officials signalling further rises likely in 2027. [IR1, IR4, IR7]\n- Trump aide Natalie Harp and Trump himself emailed and wrote directly to Fed board members to demand interest rate cuts. [IR2, IR3]\n- ECB's Lagarde called the digital euro 'much better' than stablecoins and is heading to Davos after being offered the top job at the World Economic Forum. [EU1, EU4, EU5]\n- ECB officials De Cos and Vujcic commented on acting decisively on inflation and how AI adoption could boost euro zone productivity sharply. [EU3, EU6]\n- Oil prices swung and dropped amid surging US crude stockpiles, tanker attacks, supply surpluses, and Saudi Arabia cutting all oil prices to Asia for January 2027. [GEO1, GEO3, GEO6, GEO7, COM6]\n- Gold prices hit a wave of selling and saw a rally depending on the softer Fed rate outlook and post-weak jobs report. [COM1, COM5, COM8]\n\nNET VIEW PER THEME (inference)\n- Digital assets: NEUTRAL - ECB commentary focused on the digital euro versus stablecoins. [EU1]\n- EUR bonds: NEUTRAL - ECB officials discussed readiness to act on inflation and future rate paths without immediate rate action. [EU2, EU3]\n- Emerging markets: NEUTRAL - Oil price cuts to Asia and critical mineral risk landscapes present mixed conditions. [GEO2, COM6]\n- Energy & commodities: NEGATIVE - Oil prices dropped due to rising US crude stockpiles and Saudi Arabia cutting oil prices to Asia. [GEO1, COM6]\n- Energy transition: NEUTRAL - General market trends noted for low-carbon energy without specific policy shocks. [GEO4]\n- Equity / Tech: NEUTRAL - ECB officials noted AI could boost euro zone productivity, but US rate hikes introduce tighter conditions. [EU6, IR1]\n- European equity: NEUTRAL - ECB officials highlighted readiness to act on inflation and potential AI productivity boosts against ongoing leadership transitions. [EU3, EU6, EU8]\n- Financials: NEUTRAL - ECB commentary focused on inflation action and digital euro discussions. [EU1, EU3]\n- Global equity (benchmark): NEUTRAL - Mixed signals from tightening US monetary policy, fluctuating oil prices, and euro-zone productivity discussions. [IR1, GEO1, EU6]\n- Income strategies: NEUTRAL - Mixed interest rate environments provide offsetting income dynamics. [IR1, EU2]\n- Industrial & strategic metals: NEUTRAL - Global critical mineral risks noted but lack direct pricing direction. [GEO2]\n- Leveraged & inverse: NEUTRAL - Driven by underlying asset volatility across shifting Fed and oil updates. [IR1, GEO1]\n- Money market (cash): NEUTRAL - ECB short-term rates follow euro-area policy while the Fed tightens US monetary policy. [IR1, EU2]\n- Precious metals: NEGATIVE - Gold prices faced heavy selling following the Fed's rate hike and signals of more hikes in 2027. [COM1]\n- US bonds: NEGATIVE - The Federal Reserve raised interest rates and signalled further rate hikes in 2027. [IR1, IR7]\n- US equity: NEUTRAL - US equities face pressures from the Federal Reserve's rate hikes despite political demands for rate cuts. [IR1, IR4]\n- No direct evidence (neutral): Defensive sector, Frontier tech, Health care, Home market, Size & style factors\n\nOVERALL\nThe macroeconomic landscape is dominated by the US Federal Reserve raising interest rates and signaling further hikes in 2027 despite direct political pressure from Trump. Meanwhile, the European Central Bank focuses on euro-zone productivity via AI, digital euro developments, and readiness to tackle inflation. Commodity markets face downward pressure from rising US stockpiles and Saudi price cuts to Asia, creating a complex backdrop for global portfolios.\n\n2) Market context (always true):\n- All our ETFs trade in EUR.\n- OVERNIGHT CASH (money market) follows the ECB short-term rate (EUR STR), not the Fed.\n- \"EUR bonds\" (EUR GOVT BOND, GLOBAL AGG BOND hedged to EUR, HIGHY BOND) depend on ECB / euro-area\n  interest rates and credit spreads, not on the Fed.\n- \"US bonds\" (US TREASURY 20Y) depend on the Fed and US long-term rates.\n- The Fed also matters for US equity, the US dollar and global risk appetite.\n- Leveraged ETFs follow their underlying index (e.g. NASDAQ 3X = US tech, 3 times the daily move).\n\n3) Market metrics per ETF, computed in Python by the Data agent (% values; vol = annualised volatility over 3 months;\nmax_dd_1y = worst fall from a peak in 1 year; current_dd = distance from the all-time high; vs_ma50 = price vs its\n50-day average; exposure_theme = the theme used for the theme limit: leveraged ETFs count as their underlying,\nFrontier tech counts as Equity / Tech; macro_view = the macro view our Python check uses for this ETF;\nexdiv_window = dates in past years when this ETF paid a dividend between 5 and 23 December, with the price drop;\nmax_weight_% = the highest weight allowed for this ETF):\ncode,theme,exposure_theme,macro_view,leverage,defensive,max_weight_%,ret_1m_%,ret_3m_%,ret_6m_%,vol_3m_%,max_dd_1y_%,current_dd_%,vs_ma50_%,zero_vol_days_1m,exdiv_window,data_flag\nBEL 20,Home market,Home market,neutral,1,False,20.0,3.2,10.2,11.1,15.9,-13.5,0.0,7.7,0,08 Dec 2026 -0.5%; 09 Dec 2025 -1.1%; 10 Dec 2024 -0.9%; 12 Dec 2023 -1.5%,ok\nBIOTECH,Equity / Tech,Equity / Tech,neutral,1,False,20.0,6.9,17.5,37.5,25.5,-6.6,-2.3,8.2,0,-,ok\nBITCOIN,Digital assets,Digital assets,neutral,1,False,13.3,-28.6,-31.3,-17.9,51.9,-48.9,-56.5,-28.1,0,-,ok\nBRAZIL,Emerging markets,Emerging markets,neutral,1,False,20.0,-1.1,-13.1,-3.7,58.4,-31.5,-25.7,-9.4,0,11 Dec 2025 -0.3%; 12 Dec 2024 -0.2%; 14 Dec 2023 -1.1%,ok\nCHINA A,Emerging markets,Emerging markets,neutral,1,False,19.1,1.9,-5.6,-11.8,20.4,-20.9,-20.3,0.2,0,-,ok\nCHINA LC,Emerging markets,Emerging markets,neutral,1,False,19.6,-6.8,-3.5,-3.4,19.9,-19.4,-28.1,-3.2,0,11 Dec 2025 -0.2%; 12 Dec 2024 -0.2%; 14 Dec 2023 -0.2%,ok\nCLEAN ENERGY,Energy transition,Energy transition,neutral,1,False,18.9,-4.1,-8.6,-20.8,32.5,-32.5,-26.6,-2.7,0,-,ok\nCOPPER LVG,Leveraged & inverse,Industrial & strategic metals,neutral,3,False,10.0,-29.0,-37.8,-43.6,82.6,-56.5,-73.5,-28.2,0,-,ok\nCOPPER MINERS,Industrial & strategic metals,Industrial & strategic metals,neutral,1,False,20.0,-10.2,-24.0,-23.7,44.4,-38.9,-29.3,-9.7,0,-,ok\nCRYPTO EQUITY,Digital assets,Digital assets,neutral,1,False,9.1,-15.3,-40.3,-45.3,70.0,-52.4,-62.9,-18.8,0,-,ok\nCYBERSEC,Equity / Tech,Equity / Tech,neutral,1,False,20.0,26.9,35.0,48.6,49.5,-15.3,-2.2,17.1,0,-,ok\nDEFENSE,Defensive sector,Defensive sector,neutral,1,False,20.0,7.4,7.3,3.3,28.0,-27.4,-14.7,7.8,0,-,ok\nDIVIDEND LEADERS,Size & style factors,Size & style factors,neutral,1,False,20.0,1.2,3.5,10.4,11.3,-4.4,-0.7,2.7,0,-,ok\nEMMKT,Emerging markets,Emerging markets,neutral,1,False,20.0,-0.2,-7.4,-8.6,31.8,-19.7,-12.3,-2.3,0,-,ok\nEUR GOVT BOND,Fixed income / Bonds,Fixed income / Bonds,neutral,1,True,20.0,1.4,2.0,-1.1,4.4,-5.5,-14.2,1.7,0,-,ok\nEURO BANKS,Financials,Financials,neutral,1,False,20.0,-4.6,-10.2,0.2,27.9,-17.1,-10.2,-0.0,0,-,ok\nEURO STOXX 2X,Leveraged & inverse,European equity,neutral,2,False,18.3,-3.9,-4.3,-2.9,34.8,-21.2,-11.1,0.7,0,-,ok\nEURO STOXX 50,European equity,European equity,neutral,1,False,20.0,-1.6,-1.4,0.0,17.2,-10.9,-4.9,0.8,0,-,ok\nEUROPE 600,European equity,European equity,neutral,1,False,20.0,-0.1,3.0,3.9,13.7,-9.5,-1.1,2.0,0,-,ok\nGLOBAL AGG BOND,Fixed income / Bonds,Fixed income / Bonds,neutral,1,True,20.0,0.6,1.2,-1.2,4.4,-4.8,-11.4,0.9,0,-,ok\nGOLD,Precious metals,Precious metals,negative,1,False,20.0,-3.5,-7.6,-6.6,25.8,-30.4,-23.1,-1.7,0,-,ok\nGOLD MINERS,Precious metals,Precious metals,negative,1,False,20.0,-2.8,-10.4,1.1,45.8,-35.8,-22.4,1.9,0,-,ok\nHEALTH CARE,Health care,Health care,neutral,1,False,20.0,1.6,19.3,26.2,18.1,-10.3,-1.4,4.7,0,-,ok\nHIGHY BOND,Fixed income / Bonds,Fixed income / Bonds,neutral,1,False,20.0,-0.7,-0.6,-1.0,4.5,-3.2,-1.7,0.3,0,-,ok\nHYDROGEN,Energy transition,Energy transition,neutral,1,False,20.0,1.2,-1.3,-6.0,20.3,-17.9,-11.5,1.0,0,-,ok\nIBEX 35,European equity,European equity,neutral,1,False,20.0,-2.3,-1.1,3.0,18.3,-9.9,-3.1,1.3,0,-,ok\nINDIA,Emerging markets,Emerging markets,neutral,1,False,20.0,5.8,18.2,15.8,16.0,-17.5,-8.7,10.1,0,-,ok\nKOREA,Emerging markets,Emerging markets,neutral,1,False,19.2,8.2,-17.4,-23.6,61.5,-41.7,-28.7,-1.5,0,-,ok\nNASDAQ,Equity / Tech,Equity / Tech,neutral,1,False,20.0,-0.6,-2.8,-5.3,30.4,-17.7,-11.3,-3.8,0,-,ok\nNASDAQ 3X,Leveraged & inverse,Equity / Tech,neutral,3,False,10.1,-10.9,-27.3,-36.6,87.0,-51.5,-40.5,-19.7,0,-,ok\nNASDAQ INCOME,Income strategies,Income strategies,neutral,1,False,20.0,-0.0,-1.3,0.0,27.0,-14.4,-7.8,-2.5,0,11 Dec 2025 -0.8%; 12 Dec 2024 -0.7%,ok\nOIL & GAS E&P,Energy & commodities,Energy & commodities,negative,1,False,20.0,2.8,-0.4,14.2,28.3,-19.4,-10.7,-1.8,0,-,ok\nOVERNIGHT CASH,Money market (cash),Money market (cash),neutral,1,True,100.0,0.2,0.7,1.3,0.1,-0.1,-0.0,0.2,0,-,ok\nPALLADIUM LVG,Leveraged & inverse,Precious metals,negative,2,False,8.2,-17.8,-50.7,-56.7,86.2,-88.8,-97.8,-18.5,0,-,ok\nQUANTUM,Frontier tech,Equity / Tech,neutral,1,False,20.0,2.0,-10.3,-16.4,43.9,-36.5,-24.0,-0.0,0,-,ok\nRARE EARTHS,Industrial & strategic metals,Industrial & strategic metals,neutral,1,False,10.9,-11.4,-33.4,-50.6,42.9,-59.2,-63.1,-11.3,0,-,ok\nROBOTICS,Equity / Tech,Equity / Tech,neutral,1,False,20.0,-3.7,-6.3,-7.1,36.8,-23.6,-16.9,-6.8,0,-,ok\nS&P 500,US equity,US equity,neutral,1,False,20.0,-0.7,1.2,3.1,18.5,-8.6,-4.4,-1.6,0,-,ok\nS&P 500 SHORT,Leveraged & inverse,Leveraged & inverse,neutral,-1,False,15.5,6.0,13.7,13.4,19.0,-17.2,-44.0,5.8,0,-,ok\nSEMIS,Equity / Tech,Equity / Tech,neutral,1,False,18.8,-5.3,-19.5,-28.0,67.6,-42.5,-34.3,-11.9,0,-,ok\nSILVER MINERS,Precious metals,Precious metals,negative,1,False,17.4,-4.7,-20.6,-13.7,50.4,-46.1,-34.4,-1.8,0,-,ok\nSPACE,Frontier tech,Equity / Tech,neutral,1,False,14.7,-1.0,-5.8,-25.2,54.1,-54.6,-45.9,1.1,0,-,ok\nSTAPLES,Defensive sector,Defensive sector,neutral,1,False,20.0,2.5,17.5,14.6,15.4,-8.8,-1.8,4.4,0,-,ok\nSTOXX SHORT,Leveraged & inverse,Leveraged & inverse,neutral,-2,False,10.0,3.0,2.6,0.5,34.3,-33.3,-81.6,-1.8,0,-,ok\nURANIUM,Energy transition,Energy transition,neutral,1,False,16.6,-4.1,-21.8,-28.3,44.1,-47.1,-40.4,-6.0,0,-,ok\nUS TREASURY 20Y,Fixed income / Bonds,Fixed income / Bonds,negative,1,False,20.0,-1.9,2.4,-1.7,13.3,-9.0,-33.0,-1.5,0,09 Dec 2025 -3.4%; 10 Dec 2024 -3.3%; 12 Dec 2023 -2.9%,ok\nWORLD,Global equity (benchmark),Global equity (benchmark),neutral,1,False,20.0,-0.3,1.3,3.4,17.0,-7.6,-3.0,-0.8,0,-,ok\nWORLD ENERGY,Energy & commodities,Energy & commodities,negative,1,False,20.0,4.2,4.1,20.2,23.2,-15.5,-7.0,-0.0,0,-,ok\nWORLD MIN VOL,Size & style factors,Size & style factors,neutral,1,False,20.0,3.0,10.9,15.5,8.8,-5.2,-1.0,3.6,0,-,ok\nWORLD SMALL CAP,Size & style factors,Size & style factors,neutral,1,False,20.0,0.7,2.7,2.2,15.5,-7.1,-1.3,1.5,0,-,ok\n\n4) Technical signals, computed in Python by the Technical agent (no AI). They are probabilities, not certainties:\n   in our backtest a pure momentum strategy beat WORLD only about half of the time.\nComputed in Python by the Technical Analysis agent from adjusted closing prices (T-1 close). tech_score = average percentile rank (0 worst, 1 best) of 6-month and 12-1-month momentum across our ETFs: in our 2022-2026 backtest this was the ONLY indicator with a stable predictive power for the next 5-10 trading days. tech_view: positive = tech_score >= 0.67 AND price above its 50-day average; negative = tech_score <= 0.33 AND below; else neutral. Leveraged/inverse ETFs follow their unleveraged twin (inverse = flipped). breakout_20d, rsi14 and timing_note are weak signals on their own: use them only to time an entry, never as the main reason. Momentum is a probability edge, not a certainty: it often fails at turning points.\n\nTechnical view per theme:\n- Defensive sector: neutral (avg tech_score=0.65, 100% of its ETFs above their 50-day average (STAPLES, DEFENSE))\n- Digital assets: negative (avg tech_score=0.12, 0% of its ETFs above their 50-day average (BITCOIN, CRYPTO EQUITY))\n- Emerging markets: neutral (avg tech_score=0.44, 33% of its ETFs above their 50-day average (INDIA, KOREA, EMMKT, BRAZIL, CHINA LC, CHINA A))\n- Energy & commodities: neutral (avg tech_score=0.90, 0% of its ETFs above their 50-day average (WORLD ENERGY, OIL & GAS E&P))\n- Energy transition: negative (avg tech_score=0.31, 33% of its ETFs above their 50-day average (HYDROGEN, CLEAN ENERGY, URANIUM))\n- Equity / Tech: neutral (avg tech_score=0.72, 40% of its ETFs above their 50-day average (CYBERSEC, BIOTECH, ROBOTICS, SEMIS, NASDAQ))\n- European equity: neutral (avg tech_score=0.65, 100% of its ETFs above their 50-day average (IBEX 35, EUROPE 600, EURO STOXX 50))\n- Financials: neutral (avg tech_score=0.73, 0% of its ETFs above their 50-day average (EURO BANKS))\n- Fixed income / Bonds: neutral (avg tech_score=0.39, 75% of its ETFs above their 50-day average (HIGHY BOND, US TREASURY 20Y, EUR GOVT BOND, GLOBAL AGG BOND))\n- Frontier tech: neutral (avg tech_score=0.32, 50% of its ETFs above their 50-day average (SPACE, QUANTUM))\n- Global equity (benchmark): neutral (avg tech_score=0.68, 0% of its ETFs above their 50-day average (WORLD))\n- Health care: positive (avg tech_score=0.89, 100% of its ETFs above their 50-day average (HEALTH CARE))\n- Home market: positive (avg tech_score=0.81, 100% of its ETFs above their 50-day average (BEL 20))\n- Income strategies: neutral (avg tech_score=0.51, 0% of its ETFs above their 50-day average (NASDAQ INCOME))\n- Industrial & strategic metals: negative (avg tech_score=0.20, 0% of its ETFs above their 50-day average (COPPER MINERS, RARE EARTHS))\n- Precious metals: neutral (avg tech_score=0.36, 33% of its ETFs above their 50-day average (GOLD MINERS, GOLD, SILVER MINERS))\n- Size & style factors: positive (avg tech_score=0.72, 100% of its ETFs above their 50-day average (DIVIDEND LEADERS, WORLD MIN VOL, WORLD SMALL CAP))\n- US equity: neutral (avg tech_score=0.67, 0% of its ETFs above their 50-day average (S&P 500))\n\nTechnical signals per ETF (as of 2026-12-09):\ncode,tech_view,confidence,tech_score,mom_rank,mom_6m_%,mom_12_1_%,vs_ma50_%,rsi14,breakout_20d,behaviour,timing_note\nCYBERSEC,positive,high,0.98,1.0,48.6,50.0,17.1,67.0,False,mixed,-\nBIOTECH,positive,medium,0.94,2.0,37.5,35.6,8.2,64.0,False,mean-reverting,-\nWORLD ENERGY,neutral,-,0.93,3.0,20.2,44.3,-0.0,54.0,False,trending,-\nHEALTH CARE,positive,high,0.89,4.0,26.2,24.0,4.7,58.0,False,mixed,-\nOIL & GAS E&P,neutral,-,0.87,5.0,14.2,31.7,-1.8,49.0,False,trending,-\nBEL 20,positive,high,0.81,6.0,11.1,23.9,7.7,72.0,True,trending,breakout to a 20-day high on high volume; overbought (RSI > 70): risk of buying after a sharp rise\nSTAPLES,positive,medium,0.8,7.0,14.6,21.9,4.4,55.0,False,mean-reverting,-\nDIVIDEND LEADERS,positive,high,0.79,8.0,10.4,23.3,2.7,59.0,False,trending,-\nEURO BANKS,neutral,-,0.73,9.0,0.2,24.3,-0.0,51.0,False,mixed,-\nIBEX 35,positive,medium,0.72,10.0,3.0,21.9,1.3,52.0,False,mean-reverting,-\nEUROPE 600,positive,medium,0.71,11.0,3.9,16.8,2.0,57.0,False,mean-reverting,-\nWORLD MIN VOL,positive,medium,0.7,12.0,15.5,15.5,3.6,63.0,False,mean-reverting,-\nWORLD,neutral,-,0.68,13.0,3.4,16.6,-0.8,50.0,False,mean-reverting,-\nS&P 500,neutral,-,0.67,14.0,3.1,16.7,-1.6,48.0,False,mean-reverting,-\nWORLD SMALL CAP,positive,medium,0.67,14.0,2.2,18.6,1.5,55.0,False,mean-reverting,-\nROBOTICS,neutral,-,0.61,16.0,-7.1,27.0,-6.8,46.0,False,mixed,-\nINDIA,neutral,-,0.6,17.0,15.8,1.2,10.1,73.0,False,mixed,overbought (RSI > 70): risk of buying after a sharp rise\nKOREA,neutral,-,0.6,17.0,-23.6,64.1,-1.5,53.0,False,mean-reverting,-\nSEMIS,neutral,-,0.56,19.0,-28.0,59.6,-11.9,46.0,False,mean-reverting,-\nEURO STOXX 2X,neutral,-,0.51,,-2.9,21.5,0.7,53.0,False,leveraged (follows EURO STOXX 50),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nEMMKT,neutral,-,0.51,20.0,-8.6,19.0,-2.3,50.0,False,mean-reverting,-\nNASDAQ INCOME,neutral,-,0.51,20.0,0.0,13.4,-2.5,50.0,False,mean-reverting,-\nEURO STOXX 50,neutral,-,0.51,20.0,0.0,13.3,0.8,54.0,False,mean-reverting,-\nGOLD MINERS,neutral,-,0.51,20.0,1.1,7.5,1.9,56.0,False,mean-reverting,-\nSTOXX SHORT,neutral,-,0.49,,0.5,-23.2,-1.8,46.0,False,leveraged (follows EURO STOXX 50),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nHYDROGEN,neutral,-,0.49,24.0,-6.0,16.4,1.0,53.0,False,mean-reverting,-\nDEFENSE,neutral,-,0.49,24.0,3.3,-0.6,7.8,66.0,True,trending,breakout to a 20-day high (volume not confirmed)\nNASDAQ,neutral,-,0.49,24.0,-5.3,16.0,-3.8,48.0,False,mean-reverting,-\nNASDAQ 3X,neutral,-,0.49,,-36.6,10.8,-19.7,45.0,False,leveraged (follows NASDAQ),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nHIGHY BOND,neutral,-,0.43,27.0,-1.0,1.4,0.3,52.0,False,mean-reverting,-\nBRAZIL,neutral,-,0.42,28.0,-3.7,7.8,-9.4,45.0,False,trending,-\nUS TREASURY 20Y,neutral,-,0.41,29.0,-1.7,2.3,-1.5,36.0,False,mean-reverting,-\nCOPPER LVG,neutral,-,0.4,30.0,-43.6,21.2,-28.2,40.0,False,leveraged,-\nEUR GOVT BOND,neutral,-,0.37,31.0,-1.1,-1.4,1.7,69.0,False,mean-reverting,-\nCOPPER MINERS,neutral,-,0.36,32.0,-23.7,15.6,-9.7,47.0,False,mixed,-\nCLEAN ENERGY,neutral,-,0.34,33.0,-20.8,14.5,-2.7,48.0,False,mean-reverting,-\nGLOBAL AGG BOND,neutral,-,0.34,33.0,-1.2,-1.4,0.9,60.0,False,mean-reverting,-\nS&P 500 SHORT,neutral,-,0.33,,13.4,0.1,5.8,60.0,False,leveraged (follows S&P 500),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nSPACE,neutral,-,0.32,35.0,-25.2,15.2,1.1,53.0,False,mixed,-\nQUANTUM,negative,medium,0.31,36.0,-16.4,3.7,-0.0,55.0,False,trending,-\nCHINA LC,negative,high,0.3,37.0,-3.4,-5.4,-3.2,42.0,False,trending,-\nGOLD,negative,medium,0.3,37.0,-6.6,-1.2,-1.7,53.0,False,mean-reverting,-\nSILVER MINERS,negative,high,0.28,39.0,-13.7,-0.1,-1.8,54.0,False,mixed,-\nCHINA A,neutral,-,0.23,40.0,-11.8,-1.6,0.2,52.0,False,trending,-\nBITCOIN,negative,high,0.18,41.0,-17.9,-15.0,-28.1,32.0,False,trending,-\nURANIUM,negative,high,0.1,42.0,-28.3,-21.1,-6.0,49.0,False,mixed,-\nCRYPTO EQUITY,negative,medium,0.07,43.0,-45.3,-22.5,-18.8,43.0,False,mean-reverting,-\nRARE EARTHS,negative,high,0.04,44.0,-50.6,-23.1,-11.3,43.0,False,trending,-\nPALLADIUM LVG,negative,medium,0.02,45.0,-56.7,-68.8,-18.5,44.0,False,leveraged,-\nOVERNIGHT CASH,neutral,-,,,1.3,2.3,,,False,cash-like,-\n\n\n5) Current portfolio:\nTotal value: 9,925.23 EUR | uninvested cash: 25.21 EUR (0.3%)\n- OVERNIGHT CASH: 3,498.66 EUR (35.3%)\n- WORLD: 1,977.49 EUR (19.9%)\n- HEALTH CARE: 1,970.84 EUR (19.9%)\n- STAPLES: 1,472.20 EUR (14.8%)\n- WORLD ENERGY: 980.84 EUR (9.9%)\n\nWORKFLOW\n1. Read the macro view and decide which themes to overweight, keep neutral or avoid. Separate facts from interpretations.\n2. Check the metrics: trend (ret_1m, ret_3m, vs_ma50), risk (vol_3m, max_dd_1y), data quality (data_flag) and dividends (exdiv_window).\n3. Check the technical signals: tech_view and tech_score (momentum) are the main technical evidence; rsi14, breakout_20d\n   and timing_note are weak signals, use them only to time an entry. Note where the macro and technical views disagree.\n4. Choose the ETFs and their weights, listed in ORDER OF PRIORITY (most important first).\n5. Check every rule below before answering.\n6. Write a short investment memo.\n\nRULES (checked afterwards by Python - a proposal that breaks them is rejected and sent back to you)\n- Weights are fractions of the total portfolio (0.20 = 20%), use multiples of 0.05. Their sum must be exactly 1.00: uninvested cash\n  earns nothing in this competition, so put any money you do not want to invest in OVERNIGHT CASH (it counts as defensive).\n- Your weights are the COMPLETE target portfolio: any ETF we hold that you leave out will be SOLD.\n- Max weight of each ETF = its max_weight_% column: 20% for most ETFs, less for ETFs that fell a lot in the\n  past (cap = 8% / largest observed fall over 5 years). OVERNIGHT CASH has no cap (money market fund, behaves like cash).\n- Max 10% in total in leveraged/inverse ETFs (leverage column different from 1).\n- At least 25% in defensive assets = uninvested cash + OVERNIGHT CASH, EUR GOVT BOND, GLOBAL AGG BOND (column defensive = True).\n  (Our hard limit is 20%: we plan with a safety margin because prices move between our trading days and we can rebalance only on 5 days.)\n  WARNING: the theme called \"Defensive sector\" is NOT defensive for this rule (DEFENSE is a military/aerospace equity ETF).\n- Max 35% in a single exposure_theme (OVERNIGHT CASH not counted; hard limit 40%, same safety margin).\n- Every new position must be at least 500 EUR (weight >= 5% at the current size).\n- Max 5 orders per trading day (buys and sells both count): the changes versus the current portfolio must need at most 5 orders.\n- Do not buy ETFs whose data_flag starts with \"check data\" (unreliable prices).\n- Dividends are NOT credited in this competition (portfolios are valued at closing prices only). If an ETF has dates in\n  exdiv_window, holding it on that day in December would probably cost us that price drop; the ret_* columns include\n  dividends, so they overstate what we would earn on these ETFs. Say it in the reason if you choose such an ETF.\n- Under \"Data:\" write the metrics as name=value copied from the tables (e.g. ret_3m=9.5%, tech_score=0.71, tech_view=positive):\n  Python checks every number.\n- Under \"Macro:\" write ONLY points that are actually in the macro view above (cite the headline ids); general finance knowledge goes under \"Judgement:\".\n- If you give weight to an ETF whose macro_view is negative, its reason MUST contain \"Contrary to macro view because ...\".\n- If you give weight to an ETF whose tech_view is negative, its reason MUST contain \"Contrary to technical signal because ...\".\n- Use ONLY the numbers given above. Do not compute new statistics and do not invent facts, numbers or news.\n- Do not chase extreme past returns: for a balanced profile, high volatility needs a strong, explicit reason.\n\nCOMPLETION\nAnswer with ONLY one valid JSON object, no text before or after, in exactly this format:\n{\"weights\": [{\"code\": \"ETF code exactly as in the table\", \"weight\": 0.20,\n               \"reason\": \"Data: <metrics used, as name=value> | Macro: <macro point used, with ids, or none> | Judgement: <your reasoning>\"}],\n \"memo\": \"Investment memo, max 250 words: 1) market view, 2) main choices, 3) how the portfolio differs from 100% WORLD (our benchmark), 4) key risks, 5) what would make us change, 6) themes with a POSITIVE macro view that we did not use, and why, 7) ETFs where the macro and technical views disagree, and how you weighed them.\"}\n",
+   "raw_answer": "{\"weights\": [{\"code\": \"OVERNIGHT CASH\", \"weight\": 0.35, \"reason\": \"Data: ret_3m=0.7%, vol_3m=0.1%, tech_view=neutral, max_weight_%=100.0 | Macro: none | Judgement: Maintain substantial defensive allocation to comply with rules and preserve capital amidst rising US rates [IR1].\"}, {\"code\": \"WORLD\", \"weight\": 0.20, \"reason\": \"Data: ret_3m=1.3%, tech_score=0.68, tech_view=neutral, vs_ma50_=-0.8%, max_weight_%=20.0 | Macro: Mixed signals from tightening US monetary policy, fluctuating oil prices, and euro-zone productivity discussions [IR1, GEO1, EU6] | Judgement: Core global equity holding providing broad market exposure aligned with our balanced risk profile.\"}, {\"code\": \"HEALTH CARE\", \"weight\": 0.20, \"reason\": \"Data: ret_3m=19.3%, tech_score=0.89, tech_view=positive, vs_ma50_=4.7%, max_weight_%=20.0 | Macro: none | Judgement: Strong technical momentum and defensive characteristics provide stable growth under uncertain macroeconomic conditions.\"}, {\"code\": \"STAPLES\", \"weight\": 0.15, \"reason\": \"Data: ret_3m=17.5%, tech_score=0.8, tech_view=positive, vs_ma50_=4.4%, max_weight_%=20.0 | Macro: none | Judgement: Solid positive technical score and defensive sector traits offer downside protection and steady performance.\"}, {\"code\": \"WORLD ENERGY\", \"weight\": 0.10, \"reason\": \"Data: ret_3m=4.1%, tech_score=0.93, tech_view=neutral, vs_ma50_=-0.0%, max_weight_%=20.0 | Macro: Oil prices dropped due to rising US crude stockpiles and Saudi Arabia cutting oil prices to Asia [GEO1, COM6] | Judgement: Contrary to macro view because the technical momentum remains very high (tech_score=0.93), supporting a reduced tactical allocation.\"}], \"memo\": \"1) Market view: The macroeconomic landscape is shaped by the US Federal Reserve raising interest rates and signalling further hikes in 2027 [IR1, IR7], while the ECB focuses on euro-zone productivity and inflation [EU3, EU6]. Energy commodities face downward pressure [GEO1, COM6]. 2) Main choices: We maintain OVERNIGHT CASH (35.3%) to ensure strict compliance with defensive limits, retain WORLD (20%) as our core benchmark, and keep HEALTH CARE (20%) and STAPLES (15%) for their strong positive momentum and defensive qualities. WORLD ENERGY is reduced to 10% due to negative oil news counterbalanced by strong technical scores. 3) How the portfolio differs from WORLD: It incorporates a higher defensive cash buffer and overweights non-cyclical, high-momentum sectors like health care and consumer staples. 4) Key risks: Escalating monetary tightening by the Fed and sudden commodity price swings. 5) What would make us change: Shifts in central bank rate trajectories or significant reversals in sector momentum indicators. 6) Themes with a positive macro view not used: None, as no themes hold an explicitly positive macro view in the dataset. 7) ETFs where views disagree: WORLD Energy exhibits a negative macro view due to lower oil prices [GEO1, COM6], but a positive technical view/score (0.93); we weighed this by retaining a moderate 10% allocation based on technical momentum.\"}"
+  }
+ ],
+ "pm_prompt": "ROLE\nYou are the Portfolio Manager agent of a student team managing a virtual ETF portfolio of about 10,000 EUR\nin the Belfius ReBel competition. Risk profile: BALANCED. You do not execute anything: you propose, humans approve.\n\nOBJECTIVE\nPropose the target portfolio weights for the period until the next trading days (competition ends on 23 December 2026),\ncombining the macro view, the market metrics and the technical signals, and explain every choice.\n\nINPUTS\n1) Macro/News view, written by another AI agent from news headlines (facts cite headline ids like [IR2]).\n   Treat it critically: it can be wrong.\nFACTS (from the headlines)\n- The US Federal Reserve raised interest rates in its final meeting of the year despite pressure from Trump to cut, with officials signalling further rises likely in 2027. [IR1, IR4, IR7]\n- Trump aide Natalie Harp and Trump himself emailed and wrote directly to Fed board members to demand interest rate cuts. [IR2, IR3]\n- ECB's Lagarde called the digital euro 'much better' than stablecoins and is heading to Davos after being offered the top job at the World Economic Forum. [EU1, EU4, EU5]\n- ECB officials De Cos and Vujcic commented on acting decisively on inflation and how AI adoption could boost euro zone productivity sharply. [EU3, EU6]\n- Oil prices swung and dropped amid surging US crude stockpiles, tanker attacks, supply surpluses, and Saudi Arabia cutting all oil prices to Asia for January 2027. [GEO1, GEO3, GEO6, GEO7, COM6]\n- Gold prices hit a wave of selling and saw a rally depending on the softer Fed rate outlook and post-weak jobs report. [COM1, COM5, COM8]\n\nNET VIEW PER THEME (inference)\n- Digital assets: NEUTRAL - ECB commentary focused on the digital euro versus stablecoins. [EU1]\n- EUR bonds: NEUTRAL - ECB officials discussed readiness to act on inflation and future rate paths without immediate rate action. [EU2, EU3]\n- Emerging markets: NEUTRAL - Oil price cuts to Asia and critical mineral risk landscapes present mixed conditions. [GEO2, COM6]\n- Energy & commodities: NEGATIVE - Oil prices dropped due to rising US crude stockpiles and Saudi Arabia cutting oil prices to Asia. [GEO1, COM6]\n- Energy transition: NEUTRAL - General market trends noted for low-carbon energy without specific policy shocks. [GEO4]\n- Equity / Tech: NEUTRAL - ECB officials noted AI could boost euro zone productivity, but US rate hikes introduce tighter conditions. [EU6, IR1]\n- European equity: NEUTRAL - ECB officials highlighted readiness to act on inflation and potential AI productivity boosts against ongoing leadership transitions. [EU3, EU6, EU8]\n- Financials: NEUTRAL - ECB commentary focused on inflation action and digital euro discussions. [EU1, EU3]\n- Global equity (benchmark): NEUTRAL - Mixed signals from tightening US monetary policy, fluctuating oil prices, and euro-zone productivity discussions. [IR1, GEO1, EU6]\n- Income strategies: NEUTRAL - Mixed interest rate environments provide offsetting income dynamics. [IR1, EU2]\n- Industrial & strategic metals: NEUTRAL - Global critical mineral risks noted but lack direct pricing direction. [GEO2]\n- Leveraged & inverse: NEUTRAL - Driven by underlying asset volatility across shifting Fed and oil updates. [IR1, GEO1]\n- Money market (cash): NEUTRAL - ECB short-term rates follow euro-area policy while the Fed tightens US monetary policy. [IR1, EU2]\n- Precious metals: NEGATIVE - Gold prices faced heavy selling following the Fed's rate hike and signals of more hikes in 2027. [COM1]\n- US bonds: NEGATIVE - The Federal Reserve raised interest rates and signalled further rate hikes in 2027. [IR1, IR7]\n- US equity: NEUTRAL - US equities face pressures from the Federal Reserve's rate hikes despite political demands for rate cuts. [IR1, IR4]\n- No direct evidence (neutral): Defensive sector, Frontier tech, Health care, Home market, Size & style factors\n\nOVERALL\nThe macroeconomic landscape is dominated by the US Federal Reserve raising interest rates and signaling further hikes in 2027 despite direct political pressure from Trump. Meanwhile, the European Central Bank focuses on euro-zone productivity via AI, digital euro developments, and readiness to tackle inflation. Commodity markets face downward pressure from rising US stockpiles and Saudi price cuts to Asia, creating a complex backdrop for global portfolios.\n\n2) Market context (always true):\n- All our ETFs trade in EUR.\n- OVERNIGHT CASH (money market) follows the ECB short-term rate (EUR STR), not the Fed.\n- \"EUR bonds\" (EUR GOVT BOND, GLOBAL AGG BOND hedged to EUR, HIGHY BOND) depend on ECB / euro-area\n  interest rates and credit spreads, not on the Fed.\n- \"US bonds\" (US TREASURY 20Y) depend on the Fed and US long-term rates.\n- The Fed also matters for US equity, the US dollar and global risk appetite.\n- Leveraged ETFs follow their underlying index (e.g. NASDAQ 3X = US tech, 3 times the daily move).\n\n3) Market metrics per ETF, computed in Python by the Data agent (% values; vol = annualised volatility over 3 months;\nmax_dd_1y = worst fall from a peak in 1 year; current_dd = distance from the all-time high; vs_ma50 = price vs its\n50-day average; exposure_theme = the theme used for the theme limit: leveraged ETFs count as their underlying,\nFrontier tech counts as Equity / Tech; macro_view = the macro view our Python check uses for this ETF;\nexdiv_window = dates in past years when this ETF paid a dividend between 5 and 23 December, with the price drop;\nmax_weight_% = the highest weight allowed for this ETF):\ncode,theme,exposure_theme,macro_view,leverage,defensive,max_weight_%,ret_1m_%,ret_3m_%,ret_6m_%,vol_3m_%,max_dd_1y_%,current_dd_%,vs_ma50_%,zero_vol_days_1m,exdiv_window,data_flag\nBEL 20,Home market,Home market,neutral,1,False,20.0,3.2,10.2,11.1,15.9,-13.5,0.0,7.7,0,08 Dec 2026 -0.5%; 09 Dec 2025 -1.1%; 10 Dec 2024 -0.9%; 12 Dec 2023 -1.5%,ok\nBIOTECH,Equity / Tech,Equity / Tech,neutral,1,False,20.0,6.9,17.5,37.5,25.5,-6.6,-2.3,8.2,0,-,ok\nBITCOIN,Digital assets,Digital assets,neutral,1,False,13.3,-28.6,-31.3,-17.9,51.9,-48.9,-56.5,-28.1,0,-,ok\nBRAZIL,Emerging markets,Emerging markets,neutral,1,False,20.0,-1.1,-13.1,-3.7,58.4,-31.5,-25.7,-9.4,0,11 Dec 2025 -0.3%; 12 Dec 2024 -0.2%; 14 Dec 2023 -1.1%,ok\nCHINA A,Emerging markets,Emerging markets,neutral,1,False,19.1,1.9,-5.6,-11.8,20.4,-20.9,-20.3,0.2,0,-,ok\nCHINA LC,Emerging markets,Emerging markets,neutral,1,False,19.6,-6.8,-3.5,-3.4,19.9,-19.4,-28.1,-3.2,0,11 Dec 2025 -0.2%; 12 Dec 2024 -0.2%; 14 Dec 2023 -0.2%,ok\nCLEAN ENERGY,Energy transition,Energy transition,neutral,1,False,18.9,-4.1,-8.6,-20.8,32.5,-32.5,-26.6,-2.7,0,-,ok\nCOPPER LVG,Leveraged & inverse,Industrial & strategic metals,neutral,3,False,10.0,-29.0,-37.8,-43.6,82.6,-56.5,-73.5,-28.2,0,-,ok\nCOPPER MINERS,Industrial & strategic metals,Industrial & strategic metals,neutral,1,False,20.0,-10.2,-24.0,-23.7,44.4,-38.9,-29.3,-9.7,0,-,ok\nCRYPTO EQUITY,Digital assets,Digital assets,neutral,1,False,9.1,-15.3,-40.3,-45.3,70.0,-52.4,-62.9,-18.8,0,-,ok\nCYBERSEC,Equity / Tech,Equity / Tech,neutral,1,False,20.0,26.9,35.0,48.6,49.5,-15.3,-2.2,17.1,0,-,ok\nDEFENSE,Defensive sector,Defensive sector,neutral,1,False,20.0,7.4,7.3,3.3,28.0,-27.4,-14.7,7.8,0,-,ok\nDIVIDEND LEADERS,Size & style factors,Size & style factors,neutral,1,False,20.0,1.2,3.5,10.4,11.3,-4.4,-0.7,2.7,0,-,ok\nEMMKT,Emerging markets,Emerging markets,neutral,1,False,20.0,-0.2,-7.4,-8.6,31.8,-19.7,-12.3,-2.3,0,-,ok\nEUR GOVT BOND,Fixed income / Bonds,Fixed income / Bonds,neutral,1,True,20.0,1.4,2.0,-1.1,4.4,-5.5,-14.2,1.7,0,-,ok\nEURO BANKS,Financials,Financials,neutral,1,False,20.0,-4.6,-10.2,0.2,27.9,-17.1,-10.2,-0.0,0,-,ok\nEURO STOXX 2X,Leveraged & inverse,European equity,neutral,2,False,18.3,-3.9,-4.3,-2.9,34.8,-21.2,-11.1,0.7,0,-,ok\nEURO STOXX 50,European equity,European equity,neutral,1,False,20.0,-1.6,-1.4,0.0,17.2,-10.9,-4.9,0.8,0,-,ok\nEUROPE 600,European equity,European equity,neutral,1,False,20.0,-0.1,3.0,3.9,13.7,-9.5,-1.1,2.0,0,-,ok\nGLOBAL AGG BOND,Fixed income / Bonds,Fixed income / Bonds,neutral,1,True,20.0,0.6,1.2,-1.2,4.4,-4.8,-11.4,0.9,0,-,ok\nGOLD,Precious metals,Precious metals,negative,1,False,20.0,-3.5,-7.6,-6.6,25.8,-30.4,-23.1,-1.7,0,-,ok\nGOLD MINERS,Precious metals,Precious metals,negative,1,False,20.0,-2.8,-10.4,1.1,45.8,-35.8,-22.4,1.9,0,-,ok\nHEALTH CARE,Health care,Health care,neutral,1,False,20.0,1.6,19.3,26.2,18.1,-10.3,-1.4,4.7,0,-,ok\nHIGHY BOND,Fixed income / Bonds,Fixed income / Bonds,neutral,1,False,20.0,-0.7,-0.6,-1.0,4.5,-3.2,-1.7,0.3,0,-,ok\nHYDROGEN,Energy transition,Energy transition,neutral,1,False,20.0,1.2,-1.3,-6.0,20.3,-17.9,-11.5,1.0,0,-,ok\nIBEX 35,European equity,European equity,neutral,1,False,20.0,-2.3,-1.1,3.0,18.3,-9.9,-3.1,1.3,0,-,ok\nINDIA,Emerging markets,Emerging markets,neutral,1,False,20.0,5.8,18.2,15.8,16.0,-17.5,-8.7,10.1,0,-,ok\nKOREA,Emerging markets,Emerging markets,neutral,1,False,19.2,8.2,-17.4,-23.6,61.5,-41.7,-28.7,-1.5,0,-,ok\nNASDAQ,Equity / Tech,Equity / Tech,neutral,1,False,20.0,-0.6,-2.8,-5.3,30.4,-17.7,-11.3,-3.8,0,-,ok\nNASDAQ 3X,Leveraged & inverse,Equity / Tech,neutral,3,False,10.1,-10.9,-27.3,-36.6,87.0,-51.5,-40.5,-19.7,0,-,ok\nNASDAQ INCOME,Income strategies,Income strategies,neutral,1,False,20.0,-0.0,-1.3,0.0,27.0,-14.4,-7.8,-2.5,0,11 Dec 2025 -0.8%; 12 Dec 2024 -0.7%,ok\nOIL & GAS E&P,Energy & commodities,Energy & commodities,negative,1,False,20.0,2.8,-0.4,14.2,28.3,-19.4,-10.7,-1.8,0,-,ok\nOVERNIGHT CASH,Money market (cash),Money market (cash),neutral,1,True,100.0,0.2,0.7,1.3,0.1,-0.1,-0.0,0.2,0,-,ok\nPALLADIUM LVG,Leveraged & inverse,Precious metals,negative,2,False,8.2,-17.8,-50.7,-56.7,86.2,-88.8,-97.8,-18.5,0,-,ok\nQUANTUM,Frontier tech,Equity / Tech,neutral,1,False,20.0,2.0,-10.3,-16.4,43.9,-36.5,-24.0,-0.0,0,-,ok\nRARE EARTHS,Industrial & strategic metals,Industrial & strategic metals,neutral,1,False,10.9,-11.4,-33.4,-50.6,42.9,-59.2,-63.1,-11.3,0,-,ok\nROBOTICS,Equity / Tech,Equity / Tech,neutral,1,False,20.0,-3.7,-6.3,-7.1,36.8,-23.6,-16.9,-6.8,0,-,ok\nS&P 500,US equity,US equity,neutral,1,False,20.0,-0.7,1.2,3.1,18.5,-8.6,-4.4,-1.6,0,-,ok\nS&P 500 SHORT,Leveraged & inverse,Leveraged & inverse,neutral,-1,False,15.5,6.0,13.7,13.4,19.0,-17.2,-44.0,5.8,0,-,ok\nSEMIS,Equity / Tech,Equity / Tech,neutral,1,False,18.8,-5.3,-19.5,-28.0,67.6,-42.5,-34.3,-11.9,0,-,ok\nSILVER MINERS,Precious metals,Precious metals,negative,1,False,17.4,-4.7,-20.6,-13.7,50.4,-46.1,-34.4,-1.8,0,-,ok\nSPACE,Frontier tech,Equity / Tech,neutral,1,False,14.7,-1.0,-5.8,-25.2,54.1,-54.6,-45.9,1.1,0,-,ok\nSTAPLES,Defensive sector,Defensive sector,neutral,1,False,20.0,2.5,17.5,14.6,15.4,-8.8,-1.8,4.4,0,-,ok\nSTOXX SHORT,Leveraged & inverse,Leveraged & inverse,neutral,-2,False,10.0,3.0,2.6,0.5,34.3,-33.3,-81.6,-1.8,0,-,ok\nURANIUM,Energy transition,Energy transition,neutral,1,False,16.6,-4.1,-21.8,-28.3,44.1,-47.1,-40.4,-6.0,0,-,ok\nUS TREASURY 20Y,Fixed income / Bonds,Fixed income / Bonds,negative,1,False,20.0,-1.9,2.4,-1.7,13.3,-9.0,-33.0,-1.5,0,09 Dec 2025 -3.4%; 10 Dec 2024 -3.3%; 12 Dec 2023 -2.9%,ok\nWORLD,Global equity (benchmark),Global equity (benchmark),neutral,1,False,20.0,-0.3,1.3,3.4,17.0,-7.6,-3.0,-0.8,0,-,ok\nWORLD ENERGY,Energy & commodities,Energy & commodities,negative,1,False,20.0,4.2,4.1,20.2,23.2,-15.5,-7.0,-0.0,0,-,ok\nWORLD MIN VOL,Size & style factors,Size & style factors,neutral,1,False,20.0,3.0,10.9,15.5,8.8,-5.2,-1.0,3.6,0,-,ok\nWORLD SMALL CAP,Size & style factors,Size & style factors,neutral,1,False,20.0,0.7,2.7,2.2,15.5,-7.1,-1.3,1.5,0,-,ok\n\n4) Technical signals, computed in Python by the Technical agent (no AI). They are probabilities, not certainties:\n   in our backtest a pure momentum strategy beat WORLD only about half of the time.\nComputed in Python by the Technical Analysis agent from adjusted closing prices (T-1 close). tech_score = average percentile rank (0 worst, 1 best) of 6-month and 12-1-month momentum across our ETFs: in our 2022-2026 backtest this was the ONLY indicator with a stable predictive power for the next 5-10 trading days. tech_view: positive = tech_score >= 0.67 AND price above its 50-day average; negative = tech_score <= 0.33 AND below; else neutral. Leveraged/inverse ETFs follow their unleveraged twin (inverse = flipped). breakout_20d, rsi14 and timing_note are weak signals on their own: use them only to time an entry, never as the main reason. Momentum is a probability edge, not a certainty: it often fails at turning points.\n\nTechnical view per theme:\n- Defensive sector: neutral (avg tech_score=0.65, 100% of its ETFs above their 50-day average (STAPLES, DEFENSE))\n- Digital assets: negative (avg tech_score=0.12, 0% of its ETFs above their 50-day average (BITCOIN, CRYPTO EQUITY))\n- Emerging markets: neutral (avg tech_score=0.44, 33% of its ETFs above their 50-day average (INDIA, KOREA, EMMKT, BRAZIL, CHINA LC, CHINA A))\n- Energy & commodities: neutral (avg tech_score=0.90, 0% of its ETFs above their 50-day average (WORLD ENERGY, OIL & GAS E&P))\n- Energy transition: negative (avg tech_score=0.31, 33% of its ETFs above their 50-day average (HYDROGEN, CLEAN ENERGY, URANIUM))\n- Equity / Tech: neutral (avg tech_score=0.72, 40% of its ETFs above their 50-day average (CYBERSEC, BIOTECH, ROBOTICS, SEMIS, NASDAQ))\n- European equity: neutral (avg tech_score=0.65, 100% of its ETFs above their 50-day average (IBEX 35, EUROPE 600, EURO STOXX 50))\n- Financials: neutral (avg tech_score=0.73, 0% of its ETFs above their 50-day average (EURO BANKS))\n- Fixed income / Bonds: neutral (avg tech_score=0.39, 75% of its ETFs above their 50-day average (HIGHY BOND, US TREASURY 20Y, EUR GOVT BOND, GLOBAL AGG BOND))\n- Frontier tech: neutral (avg tech_score=0.32, 50% of its ETFs above their 50-day average (SPACE, QUANTUM))\n- Global equity (benchmark): neutral (avg tech_score=0.68, 0% of its ETFs above their 50-day average (WORLD))\n- Health care: positive (avg tech_score=0.89, 100% of its ETFs above their 50-day average (HEALTH CARE))\n- Home market: positive (avg tech_score=0.81, 100% of its ETFs above their 50-day average (BEL 20))\n- Income strategies: neutral (avg tech_score=0.51, 0% of its ETFs above their 50-day average (NASDAQ INCOME))\n- Industrial & strategic metals: negative (avg tech_score=0.20, 0% of its ETFs above their 50-day average (COPPER MINERS, RARE EARTHS))\n- Precious metals: neutral (avg tech_score=0.36, 33% of its ETFs above their 50-day average (GOLD MINERS, GOLD, SILVER MINERS))\n- Size & style factors: positive (avg tech_score=0.72, 100% of its ETFs above their 50-day average (DIVIDEND LEADERS, WORLD MIN VOL, WORLD SMALL CAP))\n- US equity: neutral (avg tech_score=0.67, 0% of its ETFs above their 50-day average (S&P 500))\n\nTechnical signals per ETF (as of 2026-12-09):\ncode,tech_view,confidence,tech_score,mom_rank,mom_6m_%,mom_12_1_%,vs_ma50_%,rsi14,breakout_20d,behaviour,timing_note\nCYBERSEC,positive,high,0.98,1.0,48.6,50.0,17.1,67.0,False,mixed,-\nBIOTECH,positive,medium,0.94,2.0,37.5,35.6,8.2,64.0,False,mean-reverting,-\nWORLD ENERGY,neutral,-,0.93,3.0,20.2,44.3,-0.0,54.0,False,trending,-\nHEALTH CARE,positive,high,0.89,4.0,26.2,24.0,4.7,58.0,False,mixed,-\nOIL & GAS E&P,neutral,-,0.87,5.0,14.2,31.7,-1.8,49.0,False,trending,-\nBEL 20,positive,high,0.81,6.0,11.1,23.9,7.7,72.0,True,trending,breakout to a 20-day high on high volume; overbought (RSI > 70): risk of buying after a sharp rise\nSTAPLES,positive,medium,0.8,7.0,14.6,21.9,4.4,55.0,False,mean-reverting,-\nDIVIDEND LEADERS,positive,high,0.79,8.0,10.4,23.3,2.7,59.0,False,trending,-\nEURO BANKS,neutral,-,0.73,9.0,0.2,24.3,-0.0,51.0,False,mixed,-\nIBEX 35,positive,medium,0.72,10.0,3.0,21.9,1.3,52.0,False,mean-reverting,-\nEUROPE 600,positive,medium,0.71,11.0,3.9,16.8,2.0,57.0,False,mean-reverting,-\nWORLD MIN VOL,positive,medium,0.7,12.0,15.5,15.5,3.6,63.0,False,mean-reverting,-\nWORLD,neutral,-,0.68,13.0,3.4,16.6,-0.8,50.0,False,mean-reverting,-\nS&P 500,neutral,-,0.67,14.0,3.1,16.7,-1.6,48.0,False,mean-reverting,-\nWORLD SMALL CAP,positive,medium,0.67,14.0,2.2,18.6,1.5,55.0,False,mean-reverting,-\nROBOTICS,neutral,-,0.61,16.0,-7.1,27.0,-6.8,46.0,False,mixed,-\nINDIA,neutral,-,0.6,17.0,15.8,1.2,10.1,73.0,False,mixed,overbought (RSI > 70): risk of buying after a sharp rise\nKOREA,neutral,-,0.6,17.0,-23.6,64.1,-1.5,53.0,False,mean-reverting,-\nSEMIS,neutral,-,0.56,19.0,-28.0,59.6,-11.9,46.0,False,mean-reverting,-\nEURO STOXX 2X,neutral,-,0.51,,-2.9,21.5,0.7,53.0,False,leveraged (follows EURO STOXX 50),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nEMMKT,neutral,-,0.51,20.0,-8.6,19.0,-2.3,50.0,False,mean-reverting,-\nNASDAQ INCOME,neutral,-,0.51,20.0,0.0,13.4,-2.5,50.0,False,mean-reverting,-\nEURO STOXX 50,neutral,-,0.51,20.0,0.0,13.3,0.8,54.0,False,mean-reverting,-\nGOLD MINERS,neutral,-,0.51,20.0,1.1,7.5,1.9,56.0,False,mean-reverting,-\nSTOXX SHORT,neutral,-,0.49,,0.5,-23.2,-1.8,46.0,False,leveraged (follows EURO STOXX 50),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nHYDROGEN,neutral,-,0.49,24.0,-6.0,16.4,1.0,53.0,False,mean-reverting,-\nDEFENSE,neutral,-,0.49,24.0,3.3,-0.6,7.8,66.0,True,trending,breakout to a 20-day high (volume not confirmed)\nNASDAQ,neutral,-,0.49,24.0,-5.3,16.0,-3.8,48.0,False,mean-reverting,-\nNASDAQ 3X,neutral,-,0.49,,-36.6,10.8,-19.7,45.0,False,leveraged (follows NASDAQ),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nHIGHY BOND,neutral,-,0.43,27.0,-1.0,1.4,0.3,52.0,False,mean-reverting,-\nBRAZIL,neutral,-,0.42,28.0,-3.7,7.8,-9.4,45.0,False,trending,-\nUS TREASURY 20Y,neutral,-,0.41,29.0,-1.7,2.3,-1.5,36.0,False,mean-reverting,-\nCOPPER LVG,neutral,-,0.4,30.0,-43.6,21.2,-28.2,40.0,False,leveraged,-\nEUR GOVT BOND,neutral,-,0.37,31.0,-1.1,-1.4,1.7,69.0,False,mean-reverting,-\nCOPPER MINERS,neutral,-,0.36,32.0,-23.7,15.6,-9.7,47.0,False,mixed,-\nCLEAN ENERGY,neutral,-,0.34,33.0,-20.8,14.5,-2.7,48.0,False,mean-reverting,-\nGLOBAL AGG BOND,neutral,-,0.34,33.0,-1.2,-1.4,0.9,60.0,False,mean-reverting,-\nS&P 500 SHORT,neutral,-,0.33,,13.4,0.1,5.8,60.0,False,leveraged (follows S&P 500),\"daily-reset leverage: losses compound when the market goes sideways, hold only short term\"\nSPACE,neutral,-,0.32,35.0,-25.2,15.2,1.1,53.0,False,mixed,-\nQUANTUM,negative,medium,0.31,36.0,-16.4,3.7,-0.0,55.0,False,trending,-\nCHINA LC,negative,high,0.3,37.0,-3.4,-5.4,-3.2,42.0,False,trending,-\nGOLD,negative,medium,0.3,37.0,-6.6,-1.2,-1.7,53.0,False,mean-reverting,-\nSILVER MINERS,negative,high,0.28,39.0,-13.7,-0.1,-1.8,54.0,False,mixed,-\nCHINA A,neutral,-,0.23,40.0,-11.8,-1.6,0.2,52.0,False,trending,-\nBITCOIN,negative,high,0.18,41.0,-17.9,-15.0,-28.1,32.0,False,trending,-\nURANIUM,negative,high,0.1,42.0,-28.3,-21.1,-6.0,49.0,False,mixed,-\nCRYPTO EQUITY,negative,medium,0.07,43.0,-45.3,-22.5,-18.8,43.0,False,mean-reverting,-\nRARE EARTHS,negative,high,0.04,44.0,-50.6,-23.1,-11.3,43.0,False,trending,-\nPALLADIUM LVG,negative,medium,0.02,45.0,-56.7,-68.8,-18.5,44.0,False,leveraged,-\nOVERNIGHT CASH,neutral,-,,,1.3,2.3,,,False,cash-like,-\n\n\n5) Current portfolio:\nTotal value: 9,925.23 EUR | uninvested cash: 25.21 EUR (0.3%)\n- OVERNIGHT CASH: 3,498.66 EUR (35.3%)\n- WORLD: 1,977.49 EUR (19.9%)\n- HEALTH CARE: 1,970.84 EUR (19.9%)\n- STAPLES: 1,472.20 EUR (14.8%)\n- WORLD ENERGY: 980.84 EUR (9.9%)\n\nWORKFLOW\n1. Read the macro view and decide which themes to overweight, keep neutral or avoid. Separate facts from interpretations.\n2. Check the metrics: trend (ret_1m, ret_3m, vs_ma50), risk (vol_3m, max_dd_1y), data quality (data_flag) and dividends (exdiv_window).\n3. Check the technical signals: tech_view and tech_score (momentum) are the main technical evidence; rsi14, breakout_20d\n   and timing_note are weak signals, use them only to time an entry. Note where the macro and technical views disagree.\n4. Choose the ETFs and their weights, listed in ORDER OF PRIORITY (most important first).\n5. Check every rule below before answering.\n6. Write a short investment memo.\n\nRULES (checked afterwards by Python - a proposal that breaks them is rejected and sent back to you)\n- Weights are fractions of the total portfolio (0.20 = 20%), use multiples of 0.05. Their sum must be exactly 1.00: uninvested cash\n  earns nothing in this competition, so put any money you do not want to invest in OVERNIGHT CASH (it counts as defensive).\n- Your weights are the COMPLETE target portfolio: any ETF we hold that you leave out will be SOLD.\n- Max weight of each ETF = its max_weight_% column: 20% for most ETFs, less for ETFs that fell a lot in the\n  past (cap = 8% / largest observed fall over 5 years). OVERNIGHT CASH has no cap (money market fund, behaves like cash).\n- Max 10% in total in leveraged/inverse ETFs (leverage column different from 1).\n- At least 25% in defensive assets = uninvested cash + OVERNIGHT CASH, EUR GOVT BOND, GLOBAL AGG BOND (column defensive = True).\n  (Our hard limit is 20%: we plan with a safety margin because prices move between our trading days and we can rebalance only on 5 days.)\n  WARNING: the theme called \"Defensive sector\" is NOT defensive for this rule (DEFENSE is a military/aerospace equity ETF).\n- Max 35% in a single exposure_theme (OVERNIGHT CASH not counted; hard limit 40%, same safety margin).\n- Every new position must be at least 500 EUR (weight >= 5% at the current size).\n- Max 5 orders per trading day (buys and sells both count): the changes versus the current portfolio must need at most 5 orders.\n- Do not buy ETFs whose data_flag starts with \"check data\" (unreliable prices).\n- Dividends are NOT credited in this competition (portfolios are valued at closing prices only). If an ETF has dates in\n  exdiv_window, holding it on that day in December would probably cost us that price drop; the ret_* columns include\n  dividends, so they overstate what we would earn on these ETFs. Say it in the reason if you choose such an ETF.\n- Under \"Data:\" write the metrics as name=value copied from the tables (e.g. ret_3m=9.5%, tech_score=0.71, tech_view=positive):\n  Python checks every number.\n- Under \"Macro:\" write ONLY points that are actually in the macro view above (cite the headline ids); general finance knowledge goes under \"Judgement:\".\n- If you give weight to an ETF whose macro_view is negative, its reason MUST contain \"Contrary to macro view because ...\".\n- If you give weight to an ETF whose tech_view is negative, its reason MUST contain \"Contrary to technical signal because ...\".\n- Use ONLY the numbers given above. Do not compute new statistics and do not invent facts, numbers or news.\n- Do not chase extreme past returns: for a balanced profile, high volatility needs a strong, explicit reason.\n\nCOMPLETION\nAnswer with ONLY one valid JSON object, no text before or after, in exactly this format:\n{\"weights\": [{\"code\": \"ETF code exactly as in the table\", \"weight\": 0.20,\n               \"reason\": \"Data: <metrics used, as name=value> | Macro: <macro point used, with ids, or none> | Judgement: <your reasoning>\"}],\n \"memo\": \"Investment memo, max 250 words: 1) market view, 2) main choices, 3) how the portfolio differs from 100% WORLD (our benchmark), 4) key risks, 5) what would make us change, 6) themes with a POSITIVE macro view that we did not use, and why, 7) ETFs where the macro and technical views disagree, and how you weighed them.\"}\n",
+ "pm_raw": "{\"weights\": [{\"code\": \"OVERNIGHT CASH\", \"weight\": 0.35, \"reason\": \"Data: ret_3m=0.7%, vol_3m=0.1%, tech_view=neutral, max_weight_%=100.0 | Macro: none | Judgement: Maintain substantial defensive allocation to comply with rules and preserve capital amidst rising US rates [IR1].\"}, {\"code\": \"WORLD\", \"weight\": 0.20, \"reason\": \"Data: ret_3m=1.3%, tech_score=0.68, tech_view=neutral, vs_ma50_=-0.8%, max_weight_%=20.0 | Macro: Mixed signals from tightening US monetary policy, fluctuating oil prices, and euro-zone productivity discussions [IR1, GEO1, EU6] | Judgement: Core global equity holding providing broad market exposure aligned with our balanced risk profile.\"}, {\"code\": \"HEALTH CARE\", \"weight\": 0.20, \"reason\": \"Data: ret_3m=19.3%, tech_score=0.89, tech_view=positive, vs_ma50_=4.7%, max_weight_%=20.0 | Macro: none | Judgement: Strong technical momentum and defensive characteristics provide stable growth under uncertain macroeconomic conditions.\"}, {\"code\": \"STAPLES\", \"weight\": 0.15, \"reason\": \"Data: ret_3m=17.5%, tech_score=0.8, tech_view=positive, vs_ma50_=4.4%, max_weight_%=20.0 | Macro: none | Judgement: Solid positive technical score and defensive sector traits offer downside protection and steady performance.\"}, {\"code\": \"WORLD ENERGY\", \"weight\": 0.10, \"reason\": \"Data: ret_3m=4.1%, tech_score=0.93, tech_view=neutral, vs_ma50_=-0.0%, max_weight_%=20.0 | Macro: Oil prices dropped due to rising US crude stockpiles and Saudi Arabia cutting oil prices to Asia [GEO1, COM6] | Judgement: Contrary to macro view because the technical momentum remains very high (tech_score=0.93), supporting a reduced tactical allocation.\"}], \"memo\": \"1) Market view: The macroeconomic landscape is shaped by the US Federal Reserve raising interest rates and signalling further hikes in 2027 [IR1, IR7], while the ECB focuses on euro-zone productivity and inflation [EU3, EU6]. Energy commodities face downward pressure [GEO1, COM6]. 2) Main choices: We maintain OVERNIGHT CASH (35.3%) to ensure strict compliance with defensive limits, retain WORLD (20%) as our core benchmark, and keep HEALTH CARE (20%) and STAPLES (15%) for their strong positive momentum and defensive qualities. WORLD ENERGY is reduced to 10% due to negative oil news counterbalanced by strong technical scores. 3) How the portfolio differs from WORLD: It incorporates a higher defensive cash buffer and overweights non-cyclical, high-momentum sectors like health care and consumer staples. 4) Key risks: Escalating monetary tightening by the Fed and sudden commodity price swings. 5) What would make us change: Shifts in central bank rate trajectories or significant reversals in sector momentum indicators. 6) Themes with a positive macro view not used: None, as no themes hold an explicitly positive macro view in the dataset. 7) ETFs where views disagree: WORLD Energy exhibits a negative macro view due to lower oil prices [GEO1, COM6], but a positive technical view/score (0.93); we weighed this by retaining a moderate 10% allocation based on technical momentum.\"}",
+ "pm_model": "gemini-3.5-flash-lite",
+ "source": "AI + team edit",
+ "approval": {
+  "action": "edit",
+  "by": "Francesco",
+  "comment": "Team edit agreed on the call, OK from Francesco, Juliet, Goncalo and Morgane. Decision: one criterion, reduce what is at or below its 50-day average with a weak macro view and keep what is above, plus a small hedge. We sell all WORLD ENERGY (macro view negative: oil stockpiles, Saudi price cuts, Brent down from about 95 USD; exactly on its 50-day average) and trim WORLD from 20% to 12% (0.8% below its 50-day average, like S&P 500). We keep HEALTH CARE and STAPLES (positive technical view, about 4.5% above their 50-day average); Juliet proposed selling STAPLES as our main loser since 4 Dec, kept for consistency with the criterion. We add 8% S&P 500 SHORT as a partial hedge (Juliet; below the 10% limit for inverse ETFs, above the 500 EUR minimum): it offsets most of the US part of WORLD, so it effectively reduces our US exposure (Goncalo). Rest in OVERNIGHT CASH (about 45%), bought last. Four orders, about 47% equities and 39% net. Fed checked by hand in the news: +25bp to 4.00-4.25% on 9 Dec, two more hikes signalled for 2027; November payrolls -6,000 vs +86,000 expected; ECB likely to hike on 17 Dec. No EURO BANKS (below its 50-day average, trend not confirmed). Dividends: NASDAQ INCOME, BRAZIL, CHINA LC avoided. Critique of the AI output: (1) The AI proposed no change and kept WORLD ENERGY against a negative macro view, against the approach we agreed on Monday of not holding energy on the technical signal alone; its memo wrongly calls the technical view positive (it is neutral). (2) The macro view missed the ECB meeting of 17 Dec and mentions the weak jobs report only inside a gold headline, so key data were added by hand. (3) The first run used incomplete data: Yahoo had no 9 Dec close for 49 ETFs, all flagged stale (spotted by Morgane and Goncalo), and the manual US TREASURY 20Y fill hid the date warning; that run also fell back to flash-lite and its rules-only portfolio (81% cash) was meaningless. It was discarded and re-run after Yahoo updated (manual fills only for US TREASURY 20Y), no code change. Lesson: check that every ETF ends on the same date before reading any output. (4) Limits of our own edit: S&P 500 SHORT is a partial hedge of the US part only, carries USD exposure and resets daily; the portfolio is on the defensive side of our balanced profile, so the cash level and the hedge are the first things to review on Monday.",
+  "weights": {
+   "OVERNIGHT CASH": 0.4531,
+   "HEALTH CARE": 0.1986,
+   "STAPLES": 0.1483,
+   "WORLD": 0.12,
+   "S&P 500 SHORT": 0.08
+  }
+ },
+ "approval_errors": [],
+ "orders": [
+  {
+   "code": "WORLD ENERGY",
+   "action": "sell",
+   "amount_eur": 980.84,
+   "units": 14.0,
+   "price_T-1": 70.06
+  },
+  {
+   "code": "WORLD",
+   "action": "sell",
+   "amount_eur": 785.35,
+   "units": 6.12,
+   "price_T-1": 128.325
+  },
+  {
+   "code": "OVERNIGHT CASH",
+   "action": "buy",
+   "amount_eur": 998.35,
+   "units": 9.02,
+   "price_T-1": 110.682
+  },
+  {
+   "code": "S&P 500 SHORT",
+   "action": "buy",
+   "amount_eur": 793.02,
+   "units": 145.27,
+   "price_T-1": 5.459
+  }
+ ],
+ "not_executed": [],
+ "risk": {
+  "approved": [
+   {
+    "code": "WORLD ENERGY",
+    "action": "sell",
+    "amount_eur": 980.84,
+    "units": 14.0,
+    "price_T-1": 70.06,
+    "note": "cut to what we hold"
+   },
+   {
+    "code": "WORLD",
+    "action": "sell",
+    "amount_eur": 785.35,
+    "units": 6.12,
+    "price_T-1": 128.325,
+    "note": ""
+   },
+   {
+    "code": "OVERNIGHT CASH",
+    "action": "buy",
+    "amount_eur": 998.35,
+    "units": 9.02,
+    "price_T-1": 110.682,
+    "note": ""
+   },
+   {
+    "code": "S&P 500 SHORT",
+    "action": "buy",
+    "amount_eur": 793.02,
+    "units": 145.2684,
+    "price_T-1": 5.459,
+    "note": ""
+   }
+  ],
+  "rejected": [],
+  "cash_after_eur": 0.03,
+  "weights_after": {
+   "OVERNIGHT CASH": 0.453,
+   "WORLD": 0.12,
+   "HEALTH CARE": 0.199,
+   "STAPLES": 0.148,
+   "S&P 500 SHORT": 0.08,
+   "CASH": 0.0
+  },
+  "summary": {
+   "defensive": 0.453,
+   "uninvested_cash": 0.0,
+   "leveraged": 0.08,
+   "themes": {
+    "Defensive sector": 0.148,
+    "Global equity (benchmark)": 0.12,
+    "Health care": 0.199,
+    "Leveraged & inverse": 0.08
+   }
+  },
+  "warnings": []
+ },
+ "macro_conflicts": [],
+ "tech_conflicts": [],
+ "form": {
+  "orders": [
+   {
+    "code": "WORLD ENERGY",
+    "isin": "IE00BM67HM91",
+    "action": "sell",
+    "units": 14.0,
+    "price_T-1": 70.06,
+    "amount_eur": 980.84
+   },
+   {
+    "code": "WORLD",
+    "isin": "IE00B4L5Y983",
+    "action": "sell",
+    "units": 6.12,
+    "price_T-1": 128.325,
+    "amount_eur": 785.35
+   },
+   {
+    "code": "OVERNIGHT CASH",
+    "isin": "LU1190417599",
+    "action": "buy",
+    "units": 9.01,
+    "price_T-1": 110.682,
+    "amount_eur": 997.24
+   },
+   {
+    "code": "S&P 500 SHORT",
+    "isin": "LU0322251520",
+    "action": "buy",
+    "units": 140.89,
+    "price_T-1": 5.459,
+    "amount_eur": 769.12
+   }
+  ],
+  "cash_after": 25.04,
+  "notes": [
+   "BUY S&P 500 SHORT: cut by 23.90 EUR to keep 25 EUR of cash as a safety margin"
+  ]
+ },
+ "portfolio_before": {
+  "cash": 25.21,
+  "units": {
+   "OVERNIGHT CASH": 31.61,
+   "WORLD": 15.41,
+   "HEALTH CARE": 31.66,
+   "STAPLES": 26.86,
+   "WORLD ENERGY": 14.0
+  }
+ },
+ "llm_model": "gemini-3.5-flash-lite"
+}
